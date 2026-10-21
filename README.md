@@ -4,7 +4,7 @@ Só uma tradução não oficial pq queria jogar o jogo e achei a personagem boni
 
 ## Tradução por IA — ainda sem revisão
 
-Estou usando o **GPT Astra** para ajudar na engenharia reversa dos arquivos de texto, na extração das falas e na tradução para PT-BR. Então ainda está sem revisão, pretendo revisar depois, vou deixar os arquivos originais (inglês) para facilitar na revisão e para quem quiser ajudar XD. 
+Estou usando o **GPT Luna** para ajudar na engenharia reversa dos arquivos de texto, na extração das falas e na tradução para PT-BR. Então ainda está sem revisão, pretendo revisar depois, vou deixar os arquivos originais (inglês) para facilitar na revisão e para quem quiser ajudar XD. 
 
 ## Estado atual
 

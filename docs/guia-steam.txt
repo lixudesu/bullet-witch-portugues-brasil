@@ -12,7 +12,7 @@ Comecei esta tradução como projeto pessoal para jogar Bullet Witch em portugu�
 Estou jogando e revisando aos poucos. Esta é uma versão experimental: ainda podem aparecer erros de tradução, problemas de formatação e trechos em inglês. Não considero esta uma versão final nem 100% revisada.
 
 [h1]Tradução automática e revisão[/h1]
-O projeto utiliza assistência de IA na engenharia reversa, extração e tradução. A ampliação também utiliza Google Translate como rascunho, além de traduções diretas e ajustes manuais. É uma tradução automática (MTL), ainda sem revisão humana completa.
+Usei GPT-6.2 Sol e Google Translate como apoio na extração e na tradução. Estou revisando o texto enquanto jogo.
 
 As traduções da abertura foram testadas anteriormente. O restante da versão ampliada precisa de teste visual, principalmente acentos, quebras de linha e textos maiores.
 
@@ -24,7 +24,7 @@ Esses números não significam 2.710 falas diferentes. Textos incorporados em im
 [h1]GitHub[/h1]
 [url=https://github.com/lixudesu/bullet-witch-portugues-brasil]Bullet Witch PTBR — código, planilhas, ferramentas e instruções[/url]
 
-O repositório público contém o projeto e as traduções, sem os arquivos originais do jogo. Para gerar o patch, é necessário ter o jogo e fornecer os arquivos da própria instalação conforme o README. O ZIP gerado localmente não é baixado automaticamente ao clonar o repositório.
+[url=https://github.com/lixudesu/bullet-witch-portugues-brasil/releases/download/v0.1.0-beta.1/Bullet-Witch-PTBR-Instalador.zip]Baixar o patch PT-BR em revisão[/url]
 
 [h1]Capturas no jogo[/h1]
 [url=https://raw.githubusercontent.com/lixudesu/bullet-witch-portugues-brasil/main/docs/imagens/menu-ptbr.jpg]Menu com texto de apoio e comandos em português[/url]
@@ -32,10 +32,11 @@ Os botões gráficos do menu ainda estão em inglês.
 
 [url=https://raw.githubusercontent.com/lixudesu/bullet-witch-portugues-brasil/main/docs/imagens/legenda-abertura-ptbr.jpg]Legenda da cena de abertura em português[/url]
 
-[h1]Instalação do patch gerado[/h1]
+[h1]Instalação na Steam 1.0.5[/h1]
 [list]
-[*]Feche o jogo.
-[*]Copie a pasta data do pacote gerado para a pasta Bullet-Witch, mantendo a estrutura e substituindo os arquivos correspondentes.
+[*]Feche o jogo e extraia o ZIP em uma pasta separada.
+[*]Com Python 3 instalado, execute python aplicar.py na pasta extraída e informe o caminho da instalação de Bullet-Witch.
+[*]Copie a pasta data gerada para dentro de Bullet-Witch e confirme a substituição.
 [*]Selecione o idioma inglês no jogo.
 [*]Para reverter, reponha os arquivos originais correspondentes.
 [/list]

@@ -48,7 +48,11 @@ No meu teste, algumas legendas do começo já apareciam atrasadas em inglês, an
 Estou trabalhando em um patch separado para corrigir esse atraso.
 
 [h1]Como ajudar[/h1]
-Envie uma captura da tela, a fase e o trecho problemático. Sugestões de tradução e correções são bem-vindas pelas issues ou pull requests no GitHub. Nas planilhas, edite a coluna pt_br e preserve identificadores, offsets e textos de referência.
+Encontrou uma frase que dá pra melhorar? Me mande a frase do jogo e como você escreveria. Se puder, diga a fase ou envie um print.
+
+[url=https://discord.gg/GJTyXRePsb]Discord[/url] · [url=https://steamcommunity.com/id/lixudesu/]Meu perfil na Steam[/url] · [url=https://github.com/lixudesu/bullet-witch-portugues-brasil/issues/new]Abrir uma issue no GitHub[/url]
+
+Se quiser editar direto, abra um CSV na [url=https://github.com/lixudesu/bullet-witch-portugues-brasil/tree/main/traducoes]pasta de traduções[/url], clique no lápis e altere só a coluna pt_br. Depois envie um pull request para eu revisar.
 
 [h1]Créditos[/h1]
 Projeto pessoal de lixudesu, com assistência de IA, Google Translate e contribuições de revisão conforme forem chegando.

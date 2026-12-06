@@ -24,8 +24,10 @@ Estou trabalhando em um patch separado para corrigir esse atraso.
 
 ![Cena de abertura com legenda em português](docs/imagens/legenda-abertura-ptbr.jpg)
 
-## Colaborar
+## Encontrou uma frase que dá pra melhorar?
 
-Envie uma captura e indique a fase nas [issues](https://github.com/lixudesu/bullet-witch-portugues-brasil/issues). As planilhas ficam em [traducoes/](traducoes/). Ao sugerir uma alteração, edite só a coluna `pt_br`.
+Me mande a frase que apareceu no jogo e como você escreveria. Se puder, diga em qual fase apareceu ou mande um print. Pode falar comigo pelo [Discord](https://discord.gg/GJTyXRePsb), pelo [meu perfil da Steam](https://steamcommunity.com/id/lixudesu/) ou abrir uma [issue no GitHub](https://github.com/lixudesu/bullet-witch-portugues-brasil/issues/new).
+
+Se preferir editar direto, abra um CSV na [pasta de traduções](traducoes/), clique no lápis e altere só a coluna `pt_br`. Salve a sugestão e envie um **pull request** para eu revisar. O GitHub pode pedir que você crie uma cópia do repositório (fork) durante o processo.
 
 [Guia para a Steam](docs/guia-steam.txt) · [Como recompilar o patch](docs/gerar-patch.md)

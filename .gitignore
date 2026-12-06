@@ -1,13 +1,17 @@
-# Arquivos do jogo e saídas locais nunca são publicados.
+# Originais e saídas avulsas ficam locais. Só o pacote oficial entra em patches/.
 *.bin
 *.cpr
 *.xwb
 *.ssu
 /arquivos/
 reference-korean/
-/patches/
+/patches/*
+!/patches/README.md
+!/patches/Bullet-Witch-PTBR-v0.1.0-beta.1.zip
 /builds/
 /docs/arquivo-local/
+/AGENTS.md
+/.agents.md
 __pycache__/
 *.pyc
 *.log

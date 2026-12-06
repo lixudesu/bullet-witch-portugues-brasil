@@ -1,18 +1,20 @@
 # Bullet Witch PTBR
 
-Tradução não oficial que comecei para jogar Bullet Witch em português. Usei o **GPT‑6.2 Sol** e o Google Translate como apoio. Estou revisando a tradução enquanto jogo.
+Tradução não oficial de **lixudesu**. Comecei o projeto para jogar Bullet Witch em português e resolvi compartilhar com quem também quiser experimentar.
 
-**[Baixar o patch PT-BR em revisão](https://github.com/lixudesu/bullet-witch-portugues-brasil/releases/download/v0.1.0-beta.1/Bullet-Witch-PTBR-Instalador.zip)** · [Versão e instruções](https://github.com/lixudesu/bullet-witch-portugues-brasil/releases/tag/v0.1.0-beta.1)
+## Em revisão
+
+Usei **GPT‑6.2 Sol** e Google Translate como apoio na tradução. Estou jogando e revisando aos poucos. Ainda podem aparecer traduções estranhas, problemas de formatação e trechos em inglês. A versão atual cobre textos da campanha, menus, tutoriais e missões extras. Os botões gráficos do menu continuam em inglês.
 
 ## Instalar na versão Steam 1.0.5
 
-1. Feche o jogo e extraia o ZIP em uma pasta separada.
-2. Com Python 3 instalado, execute `python aplicar.py` na pasta extraída e informe o caminho da sua instalação de `Bullet-Witch`.
-3. Copie a pasta `data` que o script gerar para dentro de `Bullet-Witch` e confirme a substituição. Selecione **inglês** no jogo.
+1. Abra [patches/](patches/) e extraia o ZIP.
+2. Com o jogo fechado, copie a pasta `data` do ZIP para dentro da pasta `Bullet-Witch` e confirme a substituição.
+3. Abra o jogo com o idioma **inglês** selecionado.
 
-Se já tiver outro patch instalado, restaure os arquivos originais pela opção **Verificar integridade dos arquivos** na Steam antes de executar o script.
+## Legendas atrasadas no início
 
-A versão cobre textos extraídos da campanha, menus, tutoriais e missões extras. Textos incorporados em imagens ou vídeos, como os botões gráficos do menu, podem continuar em inglês. No meu teste, algumas legendas do começo já apareciam atrasadas em inglês antes da tradução. O patch traduz os textos e mantém os tempos das legendas.
+No meu teste com o jogo original em inglês, algumas legendas da abertura já apareciam depois da fala. Observei esse atraso antes de aplicar o PT-BR. O patch mantém os tempos das legendas do jogo.
 
 ## Capturas no jogo
 

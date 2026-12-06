@@ -24,7 +24,7 @@ Esses números não significam 2.710 falas diferentes. Textos incorporados em im
 [h1]GitHub[/h1]
 [url=https://github.com/lixudesu/bullet-witch-portugues-brasil]Bullet Witch PTBR — código, planilhas, ferramentas e instruções[/url]
 
-[url=https://github.com/lixudesu/bullet-witch-portugues-brasil/releases/download/v0.1.0-beta.1/Bullet-Witch-PTBR-Instalador.zip]Baixar o patch PT-BR em revisão[/url]
+[url=https://github.com/lixudesu/bullet-witch-portugues-brasil/tree/main/patches]Pasta patches no GitHub[/url]
 
 [h1]Capturas no jogo[/h1]
 [url=https://raw.githubusercontent.com/lixudesu/bullet-witch-portugues-brasil/main/docs/imagens/menu-ptbr.jpg]Menu com texto de apoio e comandos em português[/url]
@@ -35,8 +35,7 @@ Os botões gráficos do menu ainda estão em inglês.
 [h1]Instalação na Steam 1.0.5[/h1]
 [list]
 [*]Feche o jogo e extraia o ZIP em uma pasta separada.
-[*]Com Python 3 instalado, execute python aplicar.py na pasta extraída e informe o caminho da instalação de Bullet-Witch.
-[*]Copie a pasta data gerada para dentro de Bullet-Witch e confirme a substituição.
+[*]Copie a pasta data do ZIP para dentro de Bullet-Witch e confirme a substituição.
 [*]Selecione o idioma inglês no jogo.
 [*]Para reverter, reponha os arquivos originais correspondentes.
 [/list]

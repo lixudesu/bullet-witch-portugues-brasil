@@ -1,0 +1,53 @@
+TÍTULO
+Bullet Witch PTBR
+
+DESCRIÇÃO
+Tradução não oficial para português do Brasil, criada como projeto pessoal. Versão experimental em revisão enquanto jogo. Código, planilhas e ferramentas disponíveis no GitHub.
+
+CONTEÚDO DO GUIA (BBCode)
+
+[h1]Sobre o projeto[/h1]
+Comecei esta tradução como projeto pessoal para jogar Bullet Witch em português. Resolvi compartilhar o código e as planilhas para quem quiser experimentar ou ajudar na revisão.
+
+Estou jogando e revisando aos poucos. Esta é uma versão experimental: ainda podem aparecer erros de tradução, problemas de formatação e trechos em inglês. Não considero esta uma versão final nem 100% revisada.
+
+[h1]Tradução automática e revisão[/h1]
+O projeto utiliza assistência de IA na engenharia reversa, extração e tradução. A ampliação também utiliza Google Translate como rascunho, além de traduções diretas e ajustes manuais. É uma tradução automática (MTL), ainda sem revisão humana completa.
+
+As traduções da abertura foram testadas anteriormente. O restante da versão ampliada precisa de teste visual, principalmente acentos, quebras de linha e textos maiores.
+
+[h1]Estado atual[/h1]
+Há 2.710 registros preenchidos nas planilhas, incluindo duplicatas, contadores e textos de teste. O gerador produz 93 arquivos de patch, abrangendo textos extraídos da campanha, eventos, menus, tutoriais e missões extras.
+
+Esses números não significam 2.710 falas diferentes. Textos incorporados em imagens e vídeos não foram editados; campos ingleses vazios também não foram forçados. Alguns trechos do prólogo, créditos ou outros elementos podem permanecer em inglês.
+
+[h1]GitHub[/h1]
+[url=https://github.com/lixudesu/bullet-witch-portugues-brasil]Bullet Witch PTBR — código, planilhas, ferramentas e instruções[/url]
+
+O repositório público contém o projeto e as traduções, sem os arquivos originais do jogo. Para gerar o patch, é necessário ter o jogo e fornecer os arquivos da própria instalação conforme o README. O ZIP gerado localmente não é baixado automaticamente ao clonar o repositório.
+
+[h1]Capturas no jogo[/h1]
+[url=https://raw.githubusercontent.com/lixudesu/bullet-witch-portugues-brasil/main/docs/imagens/menu-ptbr.jpg]Menu com texto de apoio e comandos em português[/url]
+Os botões gráficos do menu ainda estão em inglês.
+
+[url=https://raw.githubusercontent.com/lixudesu/bullet-witch-portugues-brasil/main/docs/imagens/legenda-abertura-ptbr.jpg]Legenda da cena de abertura em português[/url]
+
+[h1]Instalação do patch gerado[/h1]
+[list]
+[*]Feche o jogo.
+[*]Copie a pasta data do pacote gerado para a pasta Bullet-Witch, mantendo a estrutura e substituindo os arquivos correspondentes.
+[*]Selecione o idioma inglês no jogo.
+[*]Para reverter, reponha os arquivos originais correspondentes.
+[/list]
+
+Esta tradução não corrige travamentos, desempenho nem atrasos de sincronização das legendas.
+
+[h1]Legendas atrasadas no começo[/h1]
+No meu teste, algumas legendas do começo já apareciam atrasadas em inglês, antes da tradução. Portanto, esse atraso já existia na minha instalação sem o patch PT-BR. Esta tradução não inclui uma correção de sincronização. Isso descreve o que observei, não uma confirmação de que acontece em todas as instalações.
+
+[h1]Como ajudar[/h1]
+Envie uma captura da tela, a fase e o trecho problemático. Sugestões de tradução e correções são bem-vindas pelas issues ou pull requests no GitHub. Nas planilhas, edite a coluna pt_br e preserve identificadores, offsets e textos de referência.
+
+[h1]Créditos[/h1]
+Projeto pessoal de lixudesu, com assistência de IA, Google Translate e contribuições de revisão conforme forem chegando.
+Bullet Witch pertence aos seus respectivos titulares. Este projeto não é oficial nem afiliado aos desenvolvedores ou à editora.

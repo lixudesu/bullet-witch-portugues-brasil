@@ -1,16 +1,62 @@
-# Bullet Witch Português Brasil
+# Bullet Witch PTBR
 
 Só uma tradução não oficial pq queria jogar o jogo e achei a personagem bonita é isso. 
 
 ## Tradução por IA — ainda sem revisão
 
-Estou usando o **GPT Astra** para ajudar na engenharia reversa dos arquivos de texto, na extração das falas e na tradução para PT-BR. Então ainda está sem revisão, pretendo revisar depois, vou deixar os arquivos originais (inglês) para facilitar na revisão e para quem quiser ajudar XD. 
+Estou usando o **GPT Luna** para ajudar na engenharia reversa dos arquivos de texto, na extração das falas e na tradução para PT-BR. Então ainda está sem revisão, pretendo revisar depois, vou deixar os arquivos originais (inglês) para facilitar na revisão e para quem quiser ajudar XD.
+
+Na ampliação de 06/12/2026, o restante recebeu um rascunho pelo Google Translate, com traduções diretas de mensagens, contadores e ajustes de terminologia feitos durante o trabalho com o Codex. Essa parte também é MTL, ainda sem revisão humana completa ou teste visual no jogo. As traduções anteriores foram preservadas.
 
 ## Estado atual
 
-- `BW1_0100.bin`: cena de abertura traduzida. São 16 falas em duas tabelas internas de legendas.
-- `rtevent.bin`: uma fala traduzida como teste; 168 linhas extraídas aguardam tradução e revisão.
-- As legendas traduzidas foram vistas no jogo, mas a sincronização, os acentos e as demais cenas ainda precisam de revisão.
+- Atualização de 06/12/2026: versão ampliada em `patches/Bullet-Witch-PTBR-ampliado.zip`, com 93 arquivos gerados e nenhuma pendência nas verificações de montagem.
+- `traducoes/all_text.csv`: 2.038 entradas preenchidas. `traducoes/supplemental.csv`: outras 672 entradas preenchidas, incluindo menus, opções de PC, resultados e missões extras.
+- São 2.710 registros, com duplicatas, contadores e textos de teste. Essa contagem não equivale a falas únicas nem garante que todos sejam exibidos na campanha.
+- O gerador novo identifica o idioma inglês pelos registros de código 200. Não confunde strings francesas com inglês e permite realocar textos maiores nos `.bin` e arquivos de menu. Os `.cpr` preservam o tamanho integral.
+- Textos sem campo inglês utilizável, de teste ou de outros idiomas ficam na planilha como referência. Não foram forçados em campos vazios. Imagens e vídeos com texto incorporado não foram traduzidos; isso pode incluir partes do prólogo e dos créditos. Portanto, não é uma garantia de 100% de todos os textos visíveis do jogo.
+- Somente a abertura foi confirmada anteriormente no jogo. A versão ampliada ainda precisa de teste visual, de acentos, quebras de linha e leitura dos textos realocados.
+
+### Usar a versão ampliada
+
+Feche o jogo e copie `data/` do ZIP ampliado para a pasta `Bullet-Witch`, mantendo a estrutura e substituindo os arquivos correspondentes. Selecione inglês. Nenhuma instalação foi feita automaticamente e os originais do projeto permanecem intactos. Para reverter, reponha os arquivos correspondentes de `arquivos/originais/`.
+
+Para reconstruir a versão ampliada com as traduções já salvas:
+
+```powershell
+python tools/complete_translation.py prepare --game "CAMINHO-DA-SUA-INSTALACAO/Bullet-Witch"
+python tools/complete_translation.py build
+```
+
+Requer Python 3 e a versão base Steam 1.0.5. `prepare` confere os hashes do manifesto e importa somente os 93 arquivos necessários da sua instalação para `arquivos/originais/`. Rejeita originais incompatíveis e não sobrescreve arquivos já guardados. Não é necessário copiar o jogo inteiro. `build` escreve o resultado em `patches/data/`. Para reconstruir, não é necessário o cache local da tradução automática nem acesso ao Google.
+
+Para extração suplementar, use `python tools/complete_translation.py extract --game "CAMINHO-DO-JOGO"`. Para aplicar as traduções salvas sem rede, use `python tools/complete_translation.py translate --offline`. A tradução online só é acionada explicitamente por `translate` sem `--offline`, envia apenas textos do jogo ao Google e guarda resultados em `traducoes/mtl_cache.json`. `traducoes/manual_ptbr.json` e `tools/finish_mtl.py` contêm traduções diretas e modelos repetidos. Os CSVs continuam sendo a base editável para revisão.
+
+O relatório `docs/patch_validation.json` lista tamanhos, hashes e pendências de montagem. `python tools/test_complete_translation.py` verifica realocação e preservação das tags. As verificações não substituem teste no jogo.
+
+O texto do guia para a Steam está em [`docs/guia-steam.txt`](docs/guia-steam.txt), no formato BBCode. Este projeto começou como uma tradução pessoal e está sendo revisado aos poucos durante o jogo. Relatos com captura de tela e indicação da fase ajudam na revisão.
+
+### Capturas no jogo
+
+Texto de apoio e comandos do menu em português. Os botões gráficos do menu continuam em inglês.
+
+![Menu com texto de apoio em português](docs/imagens/menu-ptbr.jpg)
+
+Legenda da cena de abertura em português.
+
+![Cena de abertura com legenda em português](docs/imagens/legenda-abertura-ptbr.jpg)
+
+### Sincronização das legendas
+
+No teste do autor, algumas legendas do começo já estavam atrasadas em inglês, antes da aplicação da tradução. O atraso já ocorria naquela instalação sem o patch PT-BR. A tradução não inclui uma correção de sincronização; esse relato não confirma que o problema ocorra em todas as instalações.
+
+Os comandos antigos abaixo regeneram apenas o patch parcial, sem suporte aos textos ampliados. Use o gerador novo para o pacote ampliado.
+
+### Testar o patch parcial da campanha
+
+O pacote `patches/Bullet-Witch-PTBR-campanha-parcial.zip` contém `data/text/` e instruções. Feche o jogo e copie `data/` para sua instalação de Bullet Witch, confirmando a substituição dos arquivos correspondentes. Use o idioma inglês. Os originais guardados em `arquivos/originais/` permanecem intactos; o patch não foi instalado automaticamente. A abertura já foi testada anteriormente; os novos textos ainda precisam de teste visual no jogo.
+
+Para regenerar: `python tools/translate_campaign.py`, `python tools/build_cenas_patch.py` e `python tools/build_bw1_0100_patch.py`. Os dois novos geradores validam os textos originais, os limites UTF-8, o tamanho final e os bytes fora das strings alteradas. `traducoes/rtevent_ptbr.txt` e `traducoes/cenas_ptbr.txt` guardam as traduções iniciais na ordem utilizada pelos geradores; revisões já preenchidas nos CSVs têm prioridade. Não execute novamente o extrator antigo sobre `all_text.csv`: ele ainda não preserva as novas revisões dessa planilha.
 
 Os CSVs em `traducoes/` são os arquivos para tradução e revisão pública. As ferramentas em `tools/` geram arquivos `.bin` modificados a partir dos originais fornecidos por quem possui o jogo.
 

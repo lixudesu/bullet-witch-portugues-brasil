@@ -16,4 +16,5 @@ __pycache__/
 
 /tools/bin/
 .venv/
+/traducoes/mtl_cache.json
 !.env.example

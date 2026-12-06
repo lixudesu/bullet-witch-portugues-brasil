@@ -1,0 +1,2062 @@
+﻿file,record,source_offset,english_offset,voice,japanese,english,pt_br,status
+hlp.bin,slot@0x2d10,,0x2ca5c,,hlp_0066,hlp_0066,hlp_0066,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2d70,,0x2ca92,,hlp_0067,hlp_0067,hlp_0067,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2dd0,,0x2cac8,,hlp_0068,hlp_0068,hlp_0068,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2e30,,0x2cafe,,hlp_0069,hlp_0069,fl_0069,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2e90,,0x2cb34,,hlp_0070,hlp_0070,hlp_0070,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2ef0,,0x2cb6a,,hlp_0071,hlp_0071,hlp_0071,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2f50,,0x2cba0,,hlp_0072,hlp_0072,fl_0072,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x2fb0,,0x2cbd6,,hlp_0073,hlp_0073,hlp_0073,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3010,,0x2cc0c,,hlp_0074,hlp_0074,fl_0074,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3070,,0x2cc42,,hlp_0075,hlp_0075,hlp_0075,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x30d0,,0x2cc78,,hlp_0076,hlp_0076,hlp_0076,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3130,,0x2ccae,,hlp_0077,hlp_0077,fl_0077,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3190,,0x2cce4,,hlp_0078,hlp_0078,fl_0078,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x31f0,,0x2cd1a,,hlp_0079,hlp_0079,fl_0079,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3250,,0x2cd50,,hlp_0080,hlp_0080,hlp_0080,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x32b0,,0x2cd86,,hlp_0081,hlp_0081,fl_0081,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3310,,0x2cdbc,,hlp_0082,hlp_0082,fl_0082,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3370,,0x2cdf2,,hlp_0083,hlp_0083,fl_0083,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x33d0,,0x2ce28,,hlp_0084,hlp_0084,fl_0084,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3430,,0x2ce5e,,hlp_0085,hlp_0085,fl_0085,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3490,,0x2ce94,,hlp_0086,hlp_0086,fl_0086,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x34f0,,0x2ceca,,hlp_0087,hlp_0087,fl_0087,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3550,,0x2cf00,,hlp_0088,hlp_0088,fl_0088,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x35b0,,0x2cf36,,hlp_0089,hlp_0089,fl_0089,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3610,,0x2cf6c,,hlp_0090,hlp_0090,hlp_0090,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3670,,0x2cfa2,,hlp_0091,hlp_0091,fl_0091,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x36d0,,0x2cfd8,,hlp_0092,hlp_0092,fl_0092,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3730,,0x2d00e,,hlp_0093,hlp_0093,fl_0093,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3790,,0x2d044,,hlp_0094,hlp_0094,fl_0094,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x37f0,,0x2d07a,,hlp_0095,hlp_0095,fl_0095,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3850,,0x2d0b0,,hlp_0096,hlp_0096,fl_0096,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x38b0,,0x2d0e6,,hlp_0097,hlp_0097,fl_0097,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3910,,0x2d11c,,hlp_0098,hlp_0098,fl_0098,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3970,,0x2d152,,hlp_0099,hlp_0099,fl_0099,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x39d0,,0x2d188,,hlp_0100,hlp_0100,lp_0100,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3a30,,0x2d1be,,hlp_0101,hlp_0101,lp_0101,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3a90,,0x2d1f4,,hlp_0102,hlp_0102,fl_0102,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3af0,,0x2d22a,,hlp_0103,hlp_0103,fl_0103,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3b50,,0x2d260,,hlp_0104,hlp_0104,fl_0104,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3bb0,,0x2d296,,hlp_0105,hlp_0105,fl_0105,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3c10,,0x2d2cc,,hlp_0106,hlp_0106,fl_0106,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3c70,,0x2d302,,hlp_0107,hlp_0107,fl_0107,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3cd0,,0x2d338,,hlp_0108,hlp_0108,fl_0108,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3d30,,0x2d36e,,hlp_0109,hlp_0109,lp_0109,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3d90,,0x2d3a4,,hlp_0110,hlp_0110,hlp_0110,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3df0,,0x2d3da,,hlp_0111,hlp_0111,fl_0111,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3e50,,0x2d410,,hlp_0112,hlp_0112,fl_0112,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3eb0,,0x2d446,,hlp_0113,hlp_0113,fl_0113,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3f10,,0x2d47c,,hlp_0114,hlp_0114,fl_0114,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3f70,,0x2d4b2,,hlp_0115,hlp_0115,fl_0115,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x3fd0,,0x2d4e8,,hlp_0116,hlp_0116,fl_0116,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4030,,0x2d51e,,hlp_0117,hlp_0117,fl_0117,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4090,,0x2d554,,hlp_0118,hlp_0118,fl_0118,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x40f0,,0x2d58a,,hlp_0119,hlp_0119,fl_0119,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4150,,0x2d5c0,,hlp_0120,hlp_0120,fl_0120,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x41b0,,0x2d5f6,,hlp_0121,hlp_0121,fl_0121,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4210,,0x2d62c,,hlp_0122,hlp_0122,fl_0122,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4270,,0x2d662,,hlp_0123,hlp_0123,fl_0123,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x42d0,,0x2d698,,hlp_0124,hlp_0124,fl_0124,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4330,,0x2d6ce,,hlp_0125,hlp_0125,fl_0125,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x4390,,0x2d704,,hlp_0126,hlp_0126,fl_0126,MTL PT-BR aplicado; aguarda teste visual
+hlp.bin,slot@0x43f0,,0x2d73a,,hlp_0127,hlp_0127,fl_0127,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0xf6c,,0x2b6c0,,ELEMENT SHOT,Element Shot,Disparo Elemental,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x102c,,0x2cd86,,ANCIENT WALL,Ancient Wall,Muralha Ancestral,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x10ec,,0x2d97e,,ROSE SPEAR,Rose Spear,Lança de Rosas,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x11ac,,0x2e617,,WILLPOWER,Willpower,Força de Vontade,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x126c,,0x2f16a,,SACRIFICE,Sacrifice,Sacrifício,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x132c,,0x2ff5a,,RAVENS PANIC,Ravens Panic,Pânico dos Corvos,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x13ec,,0x30aec,,THUNDER,Lightning,Relâmpago,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x14ac,,0x316ff,,TORNADO,Tornado,Tornado,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x156c,,0x32281,,METEO,Meteor,Meteoro,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x21cc,,0x3a00b,,hlp2_0034,hlp2_0034,hlp2_0034,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x222c,,0x3a047,,hlp2_0035,hlp2_0035,hlp2_0035,MTL PT-BR aplicado; aguarda teste visual
+hlp2.bin,slot@0x228c,,0x3a083,,hlp2_0036,hlp2_0036,hlp2_0036,MTL PT-BR aplicado; aguarda teste visual
+lsn.bin,slot@0x1090,,0x1dc24,,ｌｏａｄｉｎｇ ｓｃｅｎｅ ３０,ｌｏａｄｉｎｇ ｓｃｅｎｅ ３０,carregando cena 30,MTL PT-BR aplicado; aguarda teste visual
+lsn.bin,slot@0x10f0,,0x1dd32,,ｌｏａｄｉｎｇ ｓｃｅｎｅ ３１,ｌｏａｄｉｎｇ ｓｃｅｎｅ ３１,carregando cena 31,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x19a0,,0xbdaf,,ＭｉｓｓｉｏｎＣａｔｅｇｏｒｙ１,Mission Category 1,Categoria de Missão 1,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1a00,,0xbe49,,ＭｉｓｓｉｏｎＣａｔｅｇｏｒｙ２,Mission Category 2,Categoria de Missão 2,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1a60,,0xbee3,,ＭｉｓｓｉｏｎＣａｔｅｇｏｒｙ３,Mission Category 3,Categoria de Missão 3,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1ac0,,0xbf7d,,ＭｉｓｓｉｏｎＣａｔｅｇｏｒｙ４,Mission Category 4,Categoria de Missão 4,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1b20,,0xc00e,,ＣｏｓｔｕｍｅＣｈａｎｇｅ,Download Costume,Baixar fantasia,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1d60,,0xc0db,,ｎｏｒｍａｌ　ｃｏｓｔｕｍｅ,Regular Costume,Traje normal,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1dc0,,0xc13f,,ｃｏｓｔｕｍｅ 1,Costume 1,Traje 1,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1e20,,0xc186,,ｃｏｓｔｕｍｅ 2,Costume 2,Traje 2,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1e80,,0xc1cd,,ｃｏｓｔｕｍｅ 3,Costume 3,Traje 3,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1ee0,,0xc214,,ｃｏｓｔｕｍｅ 4,Costume 4,Traje 4,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1f40,,0xc25b,,ｃｏｓｔｕｍｅ 5,Costume 5,Traje 5,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x1fa0,,0xc2a2,,ｃｏｓｔｕｍｅ 6,Costume 6,Traje 6,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x2000,,0xc2e9,,ｃｏｓｔｕｍｅ 7,Costume 7,Traje 7,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x2060,,0xc330,,ｃｏｓｔｕｍｅ 8,Costume 8,Traje 8,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x20c0,,0xc377,,ｃｏｓｔｕｍｅ 9,Costume 9,Traje 9,MTL PT-BR aplicado; aguarda teste visual
+onm.bin,slot@0x2120,,0xc3bf,,ｃｏｓｔｕｍｅ 10,Costume 10,Traje 10,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xa50,,0x907b,,予約,予約,予約,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xab0,,0x90b1,,ＨｉｔＰｏｉｎｔ Ａｂｉｌｉｔｙ,Hit Points,Pontos de vida,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xb10,,0x911a,,ＭａｇｉｃＰｏｉｎｔ Ａｂｉｌｉｔｙ,Magic Points,Pontos Mágicos,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xb70,,0x917e,,ＭａｃｈｉｎｅＧｕｎ Ｆｏｒｍ,Machine Gun Form,Formulário de metralhadora,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xbd0,,0x91e8,,ＳｈｏｔＧｕｎ Ｆｏｒｍ,Shotgun Form,Forma de espingarda,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xc30,,0x9232,,Ｃａｎｎｏｎ Ｆｏｒｍ,Cannon Form,Forma de canhão,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xc90,,0x927c,,Ｇａｔｌｉｎｇ Ｆｏｒｍ,Gatling Form,Formulário Gatling,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xcf0,,0x92cc,,Ｅｌｅｍｅｎｔ Ｓｈｏｔ,Element Shot,Disparo Elemental,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xd50,,0x9329,,Ａｎｃｉｅｎｔ Ｗａｌｌ,Ancient Wall,Muralha Ancestral,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xdb0,,0x9382,,Ｒｏｓｅ Ｓｐｅａｒ,Rose Spear,Lança de Rosas,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xe10,,0x93d4,,Ｗｉｌｌ Ｐｏｗｅｒ,Willpower,Força de Vontade,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xe70,,0x941c,,Ｓａｃｒｉｆｉｃｅ,Sacrifice,Sacrifício,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0xed0,,0x946f,,Ｒａｖｅｎｓ Ｐａｎｉｃ,Ravens Panic,Pânico dos Corvos,MTL PT-BR aplicado; aguarda teste visual
+pup.bin,slot@0x1890,,0xb4d4,,Ｌｖ．,Lv:,Nível:,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x610,,0x213a,,ＣＬＥＡＲ　ＴＩＭＥ,Clear Time,Limpar tempo,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x670,,0x21a2,,ＳＵＲＶＩＶＡＬ　ＲＡＴＥ,Survival Rate,Taxa de sobrevivência,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x6d0,,0x2215,,ＮＯ　ＭＩＳＳ　ＣＬＥＡＲ,No Continuing,Sem continuação,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x730,,0x2294,,ＤＩＦＦＩＣＵＬＴＹ　ＦＡＣＴＯＲ,Difficulty,Dificuldade,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x790,,0x22e0,,ＳＣＯＲＥ,Score,Pontuação,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x7f0,,0x232b,,ＳＫＩＬＬ　ＰＯＩＮＴ,Skill Points,Pontos de habilidade,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x970,,0x23d0,,NORMAL,Normal,Normal,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0x9d0,,0x23f9,,HARD,Hard,Duro,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0xa30,,0x2428,,CHAOS,Chaos,Caos,MTL PT-BR aplicado; aguarda teste visual
+res.bin,slot@0xa90,,0x244c,,HELL,Hell,Inferno,MTL PT-BR aplicado; aguarda teste visual
+sts.bin,slot@0x32b0,,0xd164,,ＳＴＡＧＥ,Stage,Estágio,MTL PT-BR aplicado; aguarda teste visual
+sts.bin,slot@0x3310,,0xd19a,,ＭＩＳＳＩＯＮ,Mission,Missão,MTL PT-BR aplicado; aguarda teste visual
+sts.bin,slot@0x3370,,0xd1de,,ＢＥＳＴ　ＲＡＮＫ,Best Rank,Melhor classificação,MTL PT-BR aplicado; aguarda teste visual
+sts.bin,slot@0x33d0,,0xd250,,ＢＥＳＴ　ＳＣＯＲＥ,Best Score,Melhor pontuação,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x7fb4,,0x49472,,ＣＯＮＴＩＮＵＥ？,Ｃｏｎｔｉｎｕｅ？,Continuar?,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb794,,0x510d8,,ＤＥＦＡＵＬＴ,ＤＥＦＡＵＬＴ,PADRÃO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb7f4,,0x5117a,,ＣＵＳＴＯＭＩＺＥ,ＣＵＳＴＯＭＩＺＥ,PERSONALIZAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb854,,0x51210,,ＥＸＩＴ,ＥＸＩＴ,SAÍDA,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb8b4,,0x51295,,ＭＯＶＥ ＣＨＡＲＡＣＴＥＲ,ＭＯＶＥ ＣＨＡＲＡＣＴＥＲ,MOVER PERSONAGEM,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb914,,0x5135e,,ＭＯＶＥ ＣＡＭＥＲＡ,ＭＯＶＥ ＣＡＭＥＲＡ,MOVER CÂMERA,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb974,,0x51413,,ＭＡＧＩＣ ＲＩＮＧ,ＭＡＧＩＣ ＲＩＮＧ,Anel Mágico,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xb9d4,,0x514ba,,ＳＨＯＯＴ,ＳＨＯＯＴ,ATIRAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xba34,,0x5152f,,ＤＯＤＧＥ,ＤＯＤＧＥ,DESVIAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xba94,,0x515b6,,ＡＴＴＡＣＫ,ＡＴＴＡＣＫ,ATAQUE,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbaf4,,0x5164d,,ＷＥＡＰＯＮ ＳＥＬＥＣＴ,ＷＥＡＰＯＮ ＳＥＬＥＣＴ,SELEÇÃO DE ARMA,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbb54,,0x51702,,ＲＥＬＯＡＤ,ＲＥＬＯＡＤ,RECARREGAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbbb4,,0x51794,,ＮＯＴ ＵＳＥD,ＮＯＴ ＵＳＥＤ．,NÃO USADO.,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbc14,,0x51835,,ＵＰ/ＤＯＷＮ,ＵＰ/ＤＯＷＮ,PARA CIMA/PARA BAIXO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbc74,,0x518b2,,ＲＩＧＨＴ/ＬＥＦＴ,ＲＩＧＨＴ/ＬＥＦＴ,DIREITA/ESQUERDA,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbcd4,,0x51938,,ＮＯＲＭＡＬ,ＮＯＲＭＡＬ,NORMAL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xbd34,,0x519b0,,ＲＥＶＥＲＳＥ,ＲＥＶＥＲＳＥ,REVERTER,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc3f4,,0x51abf,,Ｓｕｂｔｉｔｌｅｓ,Ｓｕｂｔｉｔｌｅｓ,Legendas,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc454,,0x51b73,,Ｔｕｔｏｒｉａｌ,Ｔｕｔｏｒｉａｌ,Tutorial,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc4b4,,0x51c0c,,Ａｕｔｏ　Ｓａｖｅ,Ａｕｔｏ Ｓａｖｅ,Salvamento automático,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc514,,0x51ce5,,ＢＧＭ Ｖｏｌｕｍｅ,ＢＧＭ Ｖｏｌｕｍｅ,Volume da música musical,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc574,,0x51d98,,ＳＥ/Ｖｏｉｃｅ Ｖｏｌｕｍｅ,ＳＦＸ/Ｖｏｉｃｅ Ｖｏｌｕｍｅ,SFX/Volume de voz,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc5d4,,0x51e61,,Ｋｅｙ Ｃｏｎｆｉｇ,Ｃｏｎｔｒｏｌｌｅｒ Ｃｏｎｆｉｇ,Configuração do controlador,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc634,,0x51f3c,,Ｂｒｉｇｈｔｎｅｓｓ,Ｂｒｉｇｈｔｎｅｓｓ,Brilho,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc694,,0x51ff2,,Ｓｔｏｒａｇｅ Ｓｅｌｅｃｔ,Ｓｅｌｅｃｔ Ｓｔｏｒａｇｅ,Selecione Armazenamento,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc6f4,,0x520c4,,Ｐｏｗｅｒ Ｕｐ,Ｐｏｗｅｒ Ｕｐ,Energize,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc754,,0x52176,,Ｃｏｓｔｕｍｅ Ｃｈａｎｇｅ,Ｃｈａｎｇｅ Ｃｏｓｔｕｍｅ,Mudar de fantasia,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc7b4,,0x52225,,ON,ＯＮ,LIGADO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc814,,0x5224b,,OFF,ＯＦＦ,DESLIGADO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xc874,,0x5227d,,ON,ＯＮ,LIGADO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xcb74,,0x537f6,,Ｖｉｂｒａｔｉｏｎ,Ｖｉｂｒａｔｉｏｎ,Vibração,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xcbd4,,0x538ad,,Ｔｕｒｎｉｎｇ Ｓｐｅｅｄ,Ｔｕｒｎ Ｓｐｅｅｄ,Velocidade de giro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdad4,,0x544be,,Ｔｏｔａｌ ＪＡＮ,Ｔｏｔａｌ ＪＡＮ,Total JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdb34,,0x54560,,Ｔｏｔａｌ ＦＥＢ,Ｔｏｔａｌ ＦＥＢ,Total de fevereiro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdb94,,0x54602,,Ｔｏｔａｌ ＭＡＲ,Ｔｏｔａｌ ＭＡＲ,Total MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdbf4,,0x546a4,,Ｔｏｔａｌ ＡＰＲ,Ｔｏｔａｌ ＡＰＲ,TAEG total,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdc54,,0x54746,,Ｔｏｔａｌ ＭＡＹ,Ｔｏｔａｌ ＭＡＹ,Total MAIO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdcb4,,0x547e8,,Ｔｏｔａｌ ＪＵＮ,Ｔｏｔａｌ ＪＵＮ,Total JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdd14,,0x5488d,,Ｔｏｔａｌ ＪＵＬ,Ｔｏｔａｌ ＪＵＬ,Total de julho,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdd74,,0x54932,,Ｔｏｔａｌ ＡＵＧ,Ｔｏｔａｌ ＡＵＧ,Total de agosto,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xddd4,,0x549d7,,Ｔｏｔａｌ ＳＥＰ,Ｔｏｔａｌ ＳＥＰ,Total de setembro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xde34,,0x54a7c,,Ｔｏｔａｌ ＯＣＴ,Ｔｏｔａｌ ＯＣＴ,Total de outubro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xde94,,0x54b1e,,Ｔｏｔａｌ ＮＯＶ,Ｔｏｔａｌ ＮＯＶ,Novembro total,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdef4,,0x54bc0,,Ｔｏｔａｌ ＤＥＣ,Ｔｏｔａｌ ＤＥＣ,Total de dezembro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdf54,,0x54c65,,Ａｌｌ Ｓｔａｇｅｓ,Ａｌｌ Ｓｔａｇｅｓ,Todas as etapas,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xdfb4,,0x54d3e,,Ｓｔａｇｅ １ ＪＡＮ,Ｓｔａｇｅ １ ＪＡＮ,Fase 1 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe014,,0x54df8,,Ｓｔａｇｅ １ ＦＥＢ,Ｓｔａｇｅ １ ＦＥＢ,Fase 1 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe074,,0x54eb2,,Ｓｔａｇｅ １ ＭＡＲ,Ｓｔａｇｅ １ ＭＡＲ,Fase 1 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe0d4,,0x54f6c,,Ｓｔａｇｅ １ ＡＰＲ,Ｓｔａｇｅ １ ＡＰＲ,Fase 1 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe134,,0x55026,,Ｓｔａｇｅ １ ＭＡＹ,Ｓｔａｇｅ １ ＭＡＹ,Fase 1 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe194,,0x550e0,,Ｓｔａｇｅ １ ＪＵＮ,Ｓｔａｇｅ １ ＪＵＮ,Fase 1 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe1f4,,0x5519d,,Ｓｔａｇｅ １ ＪＵＬ,Ｓｔａｇｅ １ ＪＵＬ,Fase 1 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe254,,0x5525a,,Ｓｔａｇｅ １ ＡＵＧ,Ｓｔａｇｅ １ ＡＵＧ,Fase 1 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe2b4,,0x55317,,Ｓｔａｇｅ １ ＳＥＰ,Ｓｔａｇｅ １ ＳＥＰ,Fase 1 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe314,,0x553d7,,Ｓｔａｇｅ １ ＯＣＴ,Ｓｔａｇｅ １ ＯＣＴ,Fase 1 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe374,,0x55491,,Ｓｔａｇｅ １ ＮＯＶ,Ｓｔａｇｅ １ ＮＯＶ,Fase 1 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe3d4,,0x5554b,,Ｓｔａｇｅ １ ＤＥＣ,Ｓｔａｇｅ １ ＤＥＣ,Fase 1 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe434,,0x555fb,,Ｓｔａｇｅ １,Ｓｔａｇｅ １,Fase 1,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe494,,0x55683,,Ｓｔａｇｅ ２ ＪＡＮ,Ｓｔａｇｅ ２ ＪＡＮ,Fase 2 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe4f4,,0x5573d,,Ｓｔａｇｅ ２ ＦＥＢ,Ｓｔａｇｅ ２ ＦＥＢ,Fase 2 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe554,,0x557f7,,Ｓｔａｇｅ ２ ＭＡＲ,Ｓｔａｇｅ ２ ＭＡＲ,Fase 2 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe5b4,,0x558b1,,Ｓｔａｇｅ ２ ＡＰＲ,Ｓｔａｇｅ ２ ＡＰＲ,Fase 2 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe614,,0x5596b,,Ｓｔａｇｅ ２ ＭＡＹ,Ｓｔａｇｅ ２ ＭＡＹ,Fase 2 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe674,,0x55a25,,Ｓｔａｇｅ ２ ＪＵＮ,Ｓｔａｇｅ ２ ＪＵＮ,Fase 2 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe6d4,,0x55ae2,,Ｓｔａｇｅ ２ ＪＵＬ,Ｓｔａｇｅ ２ ＪＵＬ,Fase 2 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe734,,0x55b9f,,Ｓｔａｇｅ ２ ＡＵＧ,Ｓｔａｇｅ ２ ＡＵＧ,Fase 2 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe794,,0x55c5c,,Ｓｔａｇｅ ２ ＳＥＰ,Ｓｔａｇｅ ２ ＳＥＰ,Fase 2 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe7f4,,0x55d1c,,Ｓｔａｇｅ ２ ＯＣＴ,Ｓｔａｇｅ ２ ＯＣＴ,Fase 2 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe854,,0x55dd6,,Ｓｔａｇｅ ２ ＮＯＶ,Ｓｔａｇｅ ２ ＮＯＶ,Fase 2 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe8b4,,0x55e90,,Ｓｔａｇｅ ２ ＤＥＣ,Ｓｔａｇｅ ２ ＤＥＣ,Fase 2 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe914,,0x55f40,,Ｓｔａｇｅ ２,Ｓｔａｇｅ ２,Fase 2,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe974,,0x55fc8,,Ｓｔａｇｅ ３ ＪＡＮ,Ｓｔａｇｅ ３ ＪＡＮ,Fase 3 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xe9d4,,0x56082,,Ｓｔａｇｅ ３ ＦＥＢ,Ｓｔａｇｅ ３ ＦＥＢ,Fase 3 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xea34,,0x5613c,,Ｓｔａｇｅ ３ ＭＡＲ,Ｓｔａｇｅ ３ ＭＡＲ,Fase 3 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xea94,,0x561f6,,Ｓｔａｇｅ ３ ＡＰＲ,Ｓｔａｇｅ ３ ＡＰＲ,Fase 3 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xeaf4,,0x562b0,,Ｓｔａｇｅ ３ ＭＡＹ,Ｓｔａｇｅ ３ ＭＡＹ,Fase 3 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xeb54,,0x5636a,,Ｓｔａｇｅ ３ ＪＵＮ,Ｓｔａｇｅ ３ ＪＵＮ,Fase 3 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xebb4,,0x56427,,Ｓｔａｇｅ ３ ＪＵＬ,Ｓｔａｇｅ ３ ＪＵＬ,Fase 3 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xec14,,0x564e4,,Ｓｔａｇｅ ３ ＡＵＧ,Ｓｔａｇｅ ３ ＡＵＧ,Fase 3 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xec74,,0x565a1,,Ｓｔａｇｅ ３ ＳＥＰ,Ｓｔａｇｅ ３ ＳＥＰ,Fase 3 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xecd4,,0x56661,,Ｓｔａｇｅ ３ ＯＣＴ,Ｓｔａｇｅ ３ ＯＣＴ,Fase 3 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xed34,,0x5671b,,Ｓｔａｇｅ ３ ＮＯＶ,Ｓｔａｇｅ ３ ＮＯＶ,Fase 3 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xed94,,0x567d5,,Ｓｔａｇｅ ３ ＤＥＣ,Ｓｔａｇｅ ３ ＤＥＣ,Fase 3 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xedf4,,0x56885,,Ｓｔａｇｅ ３,Ｓｔａｇｅ ３,Fase 3,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xee54,,0x5690d,,Ｓｔａｇｅ ４ ＪＡＮ,Ｓｔａｇｅ ４ ＪＡＮ,Fase 4 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xeeb4,,0x569c7,,Ｓｔａｇｅ ４ ＦＥＢ,Ｓｔａｇｅ ４ ＦＥＢ,Fase 4 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xef14,,0x56a81,,Ｓｔａｇｅ ４ ＭＡＲ,Ｓｔａｇｅ ４ ＭＡＲ,Fase 4 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xef74,,0x56b3b,,Ｓｔａｇｅ ４ ＡＰＲ,Ｓｔａｇｅ ４ ＡＰＲ,Fase 4 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xefd4,,0x56bf5,,Ｓｔａｇｅ ４ ＭＡＹ,Ｓｔａｇｅ ４ ＭＡＹ,Fase 4 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf034,,0x56caf,,Ｓｔａｇｅ ４ ＪＵＮ,Ｓｔａｇｅ ４ ＪＵＮ,Fase 4 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf094,,0x56d6c,,Ｓｔａｇｅ ４ ＪＵＬ,Ｓｔａｇｅ ４ ＪＵＬ,Fase 4 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf0f4,,0x56e29,,Ｓｔａｇｅ ４ ＡＵＧ,Ｓｔａｇｅ ４ ＡＵＧ,Fase 4 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf154,,0x56ee6,,Ｓｔａｇｅ ４ ＳＥＰ,Ｓｔａｇｅ ４ ＳＥＰ,Fase 4 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf1b4,,0x56fa6,,Ｓｔａｇｅ ４ ＯＣＴ,Ｓｔａｇｅ ４ ＯＣＴ,Fase 4 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf214,,0x57060,,Ｓｔａｇｅ ４ ＮＯＶ,Ｓｔａｇｅ ４ ＮＯＶ,Fase 4 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf274,,0x5711a,,Ｓｔａｇｅ ４ ＤＥＣ,Ｓｔａｇｅ ４ ＤＥＣ,Fase 4 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf2d4,,0x571ca,,Ｓｔａｇｅ ４,Ｓｔａｇｅ ４,Fase 4,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf334,,0x57252,,Ｓｔａｇｅ ５ ＪＡＮ,Ｓｔａｇｅ ５ ＪＡＮ,Fase 5 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf394,,0x5730c,,Ｓｔａｇｅ ５ ＦＥＢ,Ｓｔａｇｅ ５ ＦＥＢ,Fase 5 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf3f4,,0x573c6,,Ｓｔａｇｅ ５ ＭＡＲ,Ｓｔａｇｅ ５ ＭＡＲ,Fase 5 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf454,,0x57480,,Ｓｔａｇｅ ５ ＡＰＲ,Ｓｔａｇｅ ５ ＡＰＲ,Fase 5 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf4b4,,0x5753a,,Ｓｔａｇｅ ５ ＭＡＹ,Ｓｔａｇｅ ５ ＭＡＹ,Fase 5 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf514,,0x575f4,,Ｓｔａｇｅ ５ ＪＵＮ,Ｓｔａｇｅ ５ ＪＵＮ,Fase 5 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf574,,0x576b1,,Ｓｔａｇｅ ５ ＪＵＬ,Ｓｔａｇｅ ５ ＪＵＬ,Fase 5 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf5d4,,0x5776e,,Ｓｔａｇｅ ５ ＡＵＧ,Ｓｔａｇｅ ５ ＡＵＧ,Fase 5 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf634,,0x5782b,,Ｓｔａｇｅ ５ ＳＥＰ,Ｓｔａｇｅ ５ ＳＥＰ,Fase 5 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf694,,0x578eb,,Ｓｔａｇｅ ５ ＯＣＴ,Ｓｔａｇｅ ５ ＯＣＴ,Fase 5 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf6f4,,0x579a5,,Ｓｔａｇｅ ５ ＮＯＶ,Ｓｔａｇｅ ５ ＮＯＶ,Fase 5 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf754,,0x57a5f,,Ｓｔａｇｅ ５ ＤＥＣ,Ｓｔａｇｅ ５ ＤＥＣ,Fase 5 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf7b4,,0x57b0f,,Ｓｔａｇｅ ５,Ｓｔａｇｅ ５,Fase 5,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf814,,0x57b97,,Ｓｔａｇｅ ６ ＪＡＮ,Ｓｔａｇｅ ６ ＪＡＮ,Fase 6 JAN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf874,,0x57c51,,Ｓｔａｇｅ ６ ＦＥＢ,Ｓｔａｇｅ ６ ＦＥＢ,Fase 6 FEV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf8d4,,0x57d0b,,Ｓｔａｇｅ ６ ＭＡＲ,Ｓｔａｇｅ ６ ＭＡＲ,Fase 6 MAR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf934,,0x57dc5,,Ｓｔａｇｅ ６ ＡＰＲ,Ｓｔａｇｅ ６ ＡＰＲ,Fase 6 ABR,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf994,,0x57e7f,,Ｓｔａｇｅ ６ ＭＡＹ,Ｓｔａｇｅ ６ ＭＡＹ,Fase 6 MAI,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xf9f4,,0x57f39,,Ｓｔａｇｅ ６ ＪＵＮ,Ｓｔａｇｅ ６ ＪＵＮ,Fase 6 JUN,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfa54,,0x57ff6,,Ｓｔａｇｅ ６ ＪＵＬ,Ｓｔａｇｅ ６ ＪＵＬ,Fase 6 JUL,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfab4,,0x580b3,,Ｓｔａｇｅ ６ ＡＵＧ,Ｓｔａｇｅ ６ ＡＵＧ,Fase 6 AGO,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfb14,,0x58170,,Ｓｔａｇｅ ６ ＳＥＰ,Ｓｔａｇｅ ６ ＳＥＰ,Fase 6 SET,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfb74,,0x58230,,Ｓｔａｇｅ ６ ＯＣＴ,Ｓｔａｇｅ ６ ＯＣＴ,Fase 6 OUT,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfbd4,,0x582ea,,Ｓｔａｇｅ ６ ＮＯＶ,Ｓｔａｇｅ ６ ＮＯＶ,Fase 6 NOV,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfc34,,0x583a4,,Ｓｔａｇｅ ６ ＤＥＣ,Ｓｔａｇｅ ６ ＤＥＣ,Fase 6 DEZ,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfc94,,0x58454,,Ｓｔａｇｅ ６,Ｓｔａｇｅ ６,Fase 6,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfcf4,,0x584ce,,Ｔｏｔａｌ,Ｔｏｔａｌ,Total,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfd54,,0x58541,,Ｔｈｉｓ Ｍｏｎｔｈ,Ｔｈｉｓ Ｍｏｎｔｈ,Este Mês,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfdb4,,0x585f4,,Ｌａｓｔ Ｍｏｎｔｈ,Ｌａｓｔ Ｍｏｎｔｈ,Mês Passado,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0xfe14,,0x586b4,,Ｆｒｉｅｎｄｓ,Ｆｒｉｅｎｄｓ,Amigos,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x14b54,,0x649af,,mem0049,ｍｅｍ００４９,mem0049,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x16e34,,0x6bf74,,ＮＯＴ　ＥＮＴＲＹ,Ｎｏ Ｅｎｔｒｙ,Sem Registro,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x170d4,,0x6c8a3,,Queen of Bullet Witch,Ｑｕｅｅｎ ｏｆ Ｂｕｌｌｅｔ Ｗｉｔｃｈ,Rainha de Bullet Witch,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17134,,0x6c9d8,,Baroness of Hell,Ｂａｒｏｎｅｓｓ ｏｆ Ｈｅｌｌ,Baronesa do Inferno,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17194,,0x6caf3,,Demon Enchantress,Ｄｅｍｏｎ Ｅｎｃｈａｎｔｒｅｓｓ,Feiticeira Demoníaca,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x171f4,,0x6cc1f,,Witchcraft Master,Ｗｉｔｃｈｃｒａｆｔ Ｍａｓｔｅｒ,Mestra da Bruxaria,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17254,,0x6cd4d,,Empress of Magic,Ｅｍｐｒｅｓｓ ｏｆ Ｍａｇｉｃ,Imperatriz da Magia,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x172b4,,0x6ce6f,,Dark Heroine,Ｄａｒｋ Ｈｅｒｏｉｎｅ,Heroína Sombria,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17314,,0x6cf4e,,Bloodstained Witch,Ｂｌｏｏｄｓｔａｉｎｅｄ Ｗｉｔｃｈ,Bruxa Ensanguentada,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17374,,0x6d063,,Moonlight Murderess,Ｍｏｏｎｌｉｇｈｔ Ｍｕｒｄｅｒｅｓｓ,Assassina ao Luar,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x173d4,,0x6d1a8,,Graceful Gunner,Ｇｒａｃｅｆｕｌ Ｇｕｎｎｅｒ,Atiradora Graciosa,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17434,,0x6d295,,Death Temptress,Ｄｅａｔｈ Ｔｅｍｐｔｒｅｓｓ,Sedutora da Morte,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x17494,,0x6d3c2,,Bullet of Death,Ｂｕｌｌｅｔ ｏｆ Ｄｅａｔｈ,Bala da Morte,MTL PT-BR aplicado; aguarda teste visual
+sys.bin,slot@0x174f4,,0x6d4a5,,Debutante Witch,Ｄｅｂｕｔａｎｔｅ Ｗｉｔｃｈ,Bruxa Estreante,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,1,,0x644,,,Controls 1,Controles 1,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,2,,0x7c8,,,"<col yellow>[Move]<col end>
+Moves you in the direction <kico mcha>
+is pushed. Push lightly to walk, and
+push hard to run.
+
+<col yellow>[View Controls]<col end>
+Use <kico mcam> to move the viewpoint around
+Alicia. This is useful for checking your
+surroundings or lining up shots.","<col yellow>[Mover]<col end>
+Mova <kico mcha> na direção desejada. Incline pouco
+para andar e mais para correr.
+
+<col yellow>[Controlar a câmera]<col end>
+Use <kico mcam> para mover a câmera ao redor de
+Alicia, observar os arredores e alinhar os
+tiros.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,3,,0xd70,,,Controls 2,Controles 2,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,4,,0xea4,,,"<col yellow>[Crouch]<col end>
+Click <kico sqt> to crouch. You can move while
+crouched using <kico mcha>.
+Crouching makes you a smaller target,
+and will also increase your accuracy.","<col yellow>[Agachar]<col end>
+Clique em <kico sqt> para se agachar. Você pode se
+mover agachado usando <kico mcha>. Agachar-se torna
+você um alvo menor e também aumenta sua
+precisão.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,5,,0x12a4,,,Shoot,Atirar,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,6,,0x13d4,,,"Pull <kico sht> to shoot what your gunsight
+is aiming at. By clicking <kico zom>,
+you can switch between ""action view,""
+which lets you check your surroundings,
+and ""shooting view,"" which is better for
+precision aiming.","Puxe <kico sht> para atirar no que sua mira está
+mirando. Ao clicar em <kico zom>, você pode
+alternar entre a “visualização de ação”, que
+permite verificar o que está ao seu redor, e a
+“visualização de tiro”, que é melhor para mira
+precisa.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,7,,0x17f0,,,Reload,Recarregar,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,8,,0x1898,,,"Press <kico rel> to reload the currently
+equipped gunrod. Reloading costs MP.","Pressione <kico rel> para recarregar a arma mágica
+atualmente equipado. Recarregar custa MP.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,9,,0x1a28,,,Magic,Magia,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,10,,0x1bf0,,,"Press <ico key_lrb> to display the magic
+ring, from which you can select various
+spells.
+
+Press <ico key_lrm> again to move between
+the different levels of magic rings.
+Press <ico key_a>, <ico key_b>, or <ico key_x> to use
+the spell on the magic ring that
+corresponds with that button.","Pressione <ico key_lrb> para exibir Anel Mágico, no
+qual você pode selecionar vários feitiços.
+ Pressione <ico key_lrm> novamente para alternar entre
+os diferentes níveis de Anel Mágicos. Pressione
+<ico key_a>, <ico key_b> ou <ico key_x> para usar o feitiço
+no Anel Mágico que corresponde a esse botão.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,11,,0x2234,,,Sacrifice,Sacrifício,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,12,,0x2330,,,"If you defeat an enemy, their body
+will act as a sacrifice, increasing
+Alicia's max MP. The most
+powerful magic spells will
+require many sacrifices.
+Not to be confused with
+the spell of the same name.","Se você derrotar um inimigo, seu corpo atuará
+como um Sacrifício, aumentando o MP máximo de
+Alicia. Os feitiços mágicos mais poderosos
+exigirão muitos Sacrifícios. Não deve ser
+confundido com o feitiço de mesmo nome.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,13,,0x26a0,,,Melee,Corpo a corpo,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,14,,0x2778,,,"Press <kico atk> to hit enemies around you
+with the gunrod. This is useful when
+you want to stun nearby enemies to
+create an opening, or when you are
+surrounded and need to escape.","Pressione <kico atk> para atingir os inimigos ao
+seu redor com a arma mágica. Isso é útil quando
+você deseja atordoar inimigos próximos para
+criar uma abertura ou quando está cercado e
+precisa escapar.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,15,,0x2b5c,,,Dodge,Desviar,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,16,,0x2ca4,,,"Press <kico dod> to leap out of harm's way.
+Works well against melee attacks,
+explosions, and most bullets. You can
+also use it to leap up steps or over
+obstacles.","Pressione <kico dod> para escapar do perigo.
+Funciona bem contra ataques corpo a corpo,
+explosões e a maioria das balas. Você também
+pode usá-lo para saltar degraus ou obstáculos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,17,,0x3180,,,Barriers,Barreiras,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,18,,0x3288,,,"Indestructible magic walls created to
+entrap civilians and impede Alicia's
+progress. To remove a barrier, you
+must  defeat the Walnut Head that
+created it.","Paredes mágicas indestrutíveis que aprisionam
+civis e bloqueiam Alicia. Para remover uma
+barreira, derrote o Cabeça de Noz que a criou.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,19,,0x35bc,,,Element Shot,Disparo Elemental,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,20,,0x3bc0,,,"Element Shot
+
+Loads the gunrod with magical bullets.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Loads the Machine Gun with
+fire rounds, the Shotgun with
+wind rounds, the Cannon with
+light rounds (click <kico mcam> to zoom)
+or the Gatling Form with
+electric rounds.","Disparo Elemental
+ Carrega a arma mágica com balas mágicas.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_a> para lançar.
+<col yellow>[Efeito de Feitiço]<col end>
+Carrega a metralhadora com cartuchos de fogo, a
+espingarda com cartuchos de vento, o canhão com
+cartuchos leves (clique em <kico mcam> para ampliar)
+ou a forma Gatling com cartuchos elétricos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,21,,0x4bd4,,,Ancient Wall,Muralha Ancestral,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,22,,0x4f30,,,"Ancient Wall
+
+A spell that creates a magic wall in
+front of you.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Creates a magical wall in front of you.
+The wall will  disappear after
+a certain amount  of time, or if it
+takes too much damage.
+
+Use it to hide from enemy gunfire or
+to block off small passages for a 
+short time.","Muralha Ancestral
+Cria uma parede mágica à sua frente.
+
+<col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o anel mágico e
+<ico key_b> para conjurar.
+<col yellow>[Efeito da magia]<col end>
+A parede desaparece após algum tempo ou ao
+receber muito dano. Use-a para se proteger dos
+tiros ou bloquear passagens por um breve
+período.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,23,,0x5784,,,Rose Spear,Lança de Rosas,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,24,,0x5a5c,,,"Rose Spear
+
+Throw a magical rose that summons
+silver spikes from the ground.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+Throw a rose in the direction
+the gunsight is pointing,
+calling multiple spikes up
+from the ground. Useful
+against clustered enemies,
+even when they're behind cover.","Lança de Rosas
+ Jogue uma rosa mágica que invoca pontas
+prateadas do chão.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_x> para lançar.
+<col yellow>[Efeito de Feitiço]<col end>
+Jogue uma rosa na direção que a mira aponta,
+invocando vários espinhos do chão. Útil contra
+inimigos agrupados, mesmo quando estão
+protegidos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,25,,0x63bc,,,Willpower,Força de Vontade,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,26,,0x6654,,,"Willpower
+
+Unleashes a magical wave of force that
+pushes back objects in front of you.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Unleashes a wave of force, pushing
+objects away from you. If you
+encounter a barricade or other
+bullet-resistant object, try
+ramming another object into it.","Força de Vontade
+ Libera uma onda mágica de força que empurra os
+objetos à sua frente.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+segundo toque. Pressione <ico key_a> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Libera uma onda de força, empurrando objetos
+para longe de você. Se você encontrar uma
+barricada ou outro objeto resistente a balas,
+tente enfiar outro objeto nela.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,27,,0x6ec0,,,Sacrifice,Sacrifício,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,28,,0x7264,,,"Sacrifice
+
+Magic that allows you to heal critically
+injured people using your own blood.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Allows you to heal critically injured
+people you come across by giving
+them some of your blood (HP).
+
+The spell will not work unless there
+are injured people nearby.
+Most effective when cast next to
+those who are curled up in pain.","Sacrifício
+Cura pessoas gravemente feridas usando seu
+sangue.
+
+<col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o anel mágico e
+<ico key_lrm> para ir ao segundo anel. Conjure com
+<ico key_b>.
+<col yellow>[Efeito da magia]<col end>
+Doe parte do seu sangue (HP) para curar os
+feridos. Só funciona se houver pessoas feridas
+por perto. É mais eficaz junto de quem está
+encolhido de dor.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,29,,0x7c50,,,Ravens Panic,Pânico dos Corvos,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,30,,0x7f04,,,"Ravens Panic
+
+Magic that summons a large horde of
+ravens to swarm over the enemy.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+Calls down a horde of ravens that
+swarm over enemies and stop
+them in their tracks.
+
+Useful for stopping fast enemies or
+disrupting large groups of foes.
+Cannot be cast indoors.","Pânico dos Corvos
+ Magia que convoca uma grande horda de corvos
+para atacar o inimigo.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+segundo toque. Pressione <ico key_x> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Invoca uma horda de corvos que enxameiam sobre
+os inimigos e os param.
+ Útil para parar inimigos rápidos ou perturbar
+grandes grupos de inimigos. Não pode ser lançado
+em ambientes fechados.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,31,,0x8794,,,Lightning,Relâmpago,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,32,,0x8a94,,,"Lightning
+
+A powerful magic spell that calls down
+a lightning bolt capable of destroying
+almost any enemy with one strike.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Upon casting, a special gunsight will
+appear. Once you have set your target,
+press <kico sht> to call down a lightning bolt
+on that location.
+
+Effective against large individual foes.","Relâmpago
+ Um poderoso feitiço mágico que invoca um raio
+capaz de destruir quase qualquer inimigo com um
+único golpe.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+terceiro toque. Pressione <ico key_a> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Após o lançamento, uma mira especial aparecerá.
+Depois de definir seu alvo, pressione <kico sht>
+para invocar um raio naquele local.
+ Eficaz contra grandes inimigos individuais.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,33,,0x935c,,,Tornado,Tornado,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,34,,0x95ac,,,"Tornado
+
+Powerful magic that summons a giant
+tornado to blow everything high
+into the air.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Calls forth a giant tornado, hurling
+everything in its path up into
+the air.
+
+Costly in terms of MP, but great against
+helicopters and/or large groups of
+enemies.","Tornado
+Magia poderosa que invoca um tornado gigante e
+lança tudo pelos ares.
+
+<col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o anel mágico e
+<ico key_lrm> para ir ao terceiro anel. Conjure com
+<ico key_b>.
+<col yellow>[Efeito da magia]<col end>
+O tornado arremessa tudo em seu caminho. Consome
+muito MP, mas é excelente contra helicópteros e
+grandes grupos de inimigos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,35,,0x9e80,,,Meteor,Meteoro,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,36,,0xa1cc,,,"Meteor
+
+Powerful magic that calls down a meteor
+that turns the entire vicinity into a sea
+of flame.
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+Calls down a meteor shower that is
+capable of destroying even skyscrapers.
+
+Though it costs a lot of MP, this
+spell reduces everything in
+sight to ash, so it is useful for
+taking out many enemies in one
+fell swoop.","Meteoro
+ Magia poderosa que invoca um meteoro que
+transforma toda a vizinhança em um mar de
+chamas.
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+terceiro toque. Pressione <ico key_x> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Invoca uma chuva de meteoros capaz de destruir
+até arranha-céus.
+ Embora custe muito MP, este feitiço reduz tudo
+à vista a cinzas, por isso é útil para eliminar
+muitos inimigos de uma só vez.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,37,,0xaaf4,,,Civilians,Civis,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,38,,0xac34,,,"Their existence has been reduced to endless
+days of running in fear of the monsters
+and their endless slaughter. They have
+all but given up hope. Some good may
+still come from saving them.","A sua existência foi reduzida a intermináveis
+​​dias de corrida com medo dos monstros e da sua
+matança sem fim. Eles praticamente perderam a
+esperança. Algum bem ainda pode advir de
+salvá-los.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,39,,0xb008,,,The Resistance,A Resistência,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,40,,0xb17c,,,"A heavily armed militia made up of
+the remnants of the U.S. military and
+those who would rather fight than flee.
+Though they are extremely
+outnumbered in this long struggle,
+they will still sometimes join Alicia
+as dependable allies in her battles.","Uma milícia fortemente armada composta pelos
+remanescentes das forças armadas dos EUA e por
+aqueles que preferem lutar a fugir. Embora
+estejam em número extremamente inferior nesta
+longa luta, às vezes eles ainda se juntarão a
+Alicia como aliados confiáveis ​​em suas
+batalhas.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,41,,0xb620,,,Maxwell,Maxwell,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,42,,0xb794,,,"Became leader of his unit of
+the Resistance after the previous
+commander died in battle.
+He met Alicia while evacuating
+a city under attack by demons
+and geists. Cheerful and
+trustworthy, he is a good man
+who always looks after his friends.","Tornou-se líder de sua unidade da Resistência
+depois que o comandante anterior morreu em
+batalha. Ele conheceu Alicia enquanto evacuava
+uma cidade sob ataque de demônios e geists.
+Alegre e confiável, é um homem bom que sempre
+cuida dos amigos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,43,,0xbca8,,,Tanks,Tanques,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,44,,0xbd9c,,,"The geists' trump cards in battle,
+these armored vehicles carry
+machine guns for suppression
+fire and cannons for mass
+destruction. Virtually impervious
+to conventional weapons,
+and almost as impervious to
+most magic.","Os trunfos dos geists em batalha, esses veículos
+blindados carregam metralhadoras para supressão
+de fogo e canhões para destruição em massa.
+Praticamente imune a armas convencionais e quase
+igualmente imune à maioria das magias.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,45,,0xc1ec,,,Helicopters,Helicópteros,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,46,,0xc2e4,,,"Geists use these flying machines for
+high-speed troop transportation.
+Efficient, maneuverable, and
+effectively bulletproof, they can
+deploy rapid reinforcements
+almost anywhere, and are a key
+component of the geists' swarming
+tactics.","Geists usam essas máquinas voadoras para
+transporte de tropas em alta velocidade.
+Eficientes, manobráveis ​​e efetivamente à prova
+de balas, eles podem implantar reforços rápidos
+em praticamente qualquer lugar e são um
+componente-chave das táticas de enxameação dos
+geists.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,47,,0xc6c4,,,Demons,Demônios,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,48,,0xc910,,,"Otherworldly beings, whose only known
+purpose on Earth is to kill and destroy.
+In the past, they only acted indirectly,
+causing wars, plagues, and disasters,
+but in recent years, they've
+manifested physically, leading their
+armies of geists across the human world.
+The U.S. Army, before its dissolution,
+gave the more prominent demons
+code names. Their forms are said to
+represent human fears and failings.
+Other than that, their true nature may
+be as unfathomable as that of the
+universe itself.","Seres de outro mundo, cujo único propósito
+conhecido na Terra é matar e destruir. No
+passado, eles agiram apenas indiretamente,
+causando guerras, pragas e desastres, mas nos
+últimos anos, manifestaram-se fisicamente,
+liderando os seus exércitos de geists por todo o
+mundo humano. O Exército dos EUA, antes de sua
+dissolução, deu codinomes aos demônios mais
+proeminentes. Diz-se que suas formas representam
+medos e falhas humanas. Fora isso, a sua
+verdadeira natureza pode ser tão insondável
+quanto a do próprio universo.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,49,,0xd238,,,Geists,Geist,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,50,,0xd374,,,"When the demons first arrived,
+they brought the souls of the
+damned with them, forcing
+those souls into new bodies and
+using them as foot soldiers.
+These ""geists"" come in different
+shapes and sizes, depending
+on how evil and strong-willed
+they were in life.","Quando os demônios chegaram, eles trouxeram as
+almas dos condenados com eles, forçando essas
+almas a entrar em novos corpos e usando-as como
+soldados de infantaria. Esses “geists” vêm em
+diferentes formas e tamanhos, dependendo de quão
+maus e obstinados eles foram em vida.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,51,,0xd820,,,Geist Soldiers,Soldados Geist,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,52,,0xd9c4,,,"Geist soldiers hate everything but crude
+humor and wanton violence. They display
+many forms of depravity, particularly in
+their habit of wearing the skins of their
+victims. Not only are they highly
+organized, but after a series of raids on
+military bases, they're armed to the
+teeth as well. They are a brutal army of
+pure evil.","Soldados geist odeiam tudo, exceto humor
+grosseiro e violência gratuita. Sua perversidade
+inclui vestir a pele das vítimas. São
+organizados e, após saquear bases militares,
+estão armados até os dentes. Um exército brutal
+de pura maldade.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,53,,0xe01c,,,Gigas,Gigas,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,54,,0xe1e0,,,"Giant geists fused together from
+the evil souls of several hundred
+people. Their minds are in constant
+chaos; all that's clear inside them is
+their drive to kill. Between their
+sheer mass and the firepower of the
+cannons grafted onto their arms,
+ten of them together could mow
+down any army in the world.","Geists gigantes formados pela fusão das almas
+malignas de centenas de pessoas. Suas mentes
+vivem em caos; só o impulso de matar é claro.
+Com seu tamanho e os canhões implantados nos
+braços, dez deles poderiam aniquilar qualquer
+exército.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,55,,0xe8c8,,,Screamers,Gritadores,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,56,,0xea98,,,"Geists born from the souls of women
+who died with deep hatred in their
+hearts. They spit out concentrated
+feelings of loss, rage, jealousy, and
+loneliness as ""grudge spirits,""
+aiming to avenge themselves by
+tormenting innocent humans.
+Both their forms and their voices
+show their unbridled madness.","Geists nasceram das almas de mulheres que
+morreram com profundo ódio em seus corações.
+Eles cospem sentimentos concentrados de perda,
+raiva, ciúme e solidão como “espíritos do
+rancor”, com o objetivo de se vingar
+atormentando humanos inocentes. Tanto suas
+formas quanto suas vozes mostram sua loucura
+desenfreada.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,57,,0xf090,,,Grudge Spirits,Espíritos do Rancor,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,58,,0xf210,,,"Screamers spit these fearsome spirits
+out into the air, sending them to
+attack humans. They latch onto their
+victims' minds, corrupting not only
+their thoughts and feelings, but their
+bodies as well. Victims transform
+into Worm Men (sometimes called
+""caterpillars,"") a fate worse than
+death.","Os gritadores cospem esses espíritos temíveis no
+ar, enviando-os para atacar os humanos. Eles se
+apegam às mentes de suas vítimas, corrompendo
+não apenas seus pensamentos e sentimentos, mas
+também seus corpos. As vítimas se transformam em
+Homens-Verme (às vezes chamados de ""lagartas""),
+um destino pior que a morte.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,59,,0xf7b0,,,Worm Men,Homens-verme,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,60,,0xf934,,,"These hideous monsters are the end
+result of a victim possessed by
+a screamer's grudge spirit. 
+Between their hideous, jagged
+movements and the flames pouring
+out of the holes in their faces,
+it is hard to believe  these things
+were ever human. Also known as
+""caterpillars.""","Esses monstros horríveis são o resultado final
+de uma vítima possuída pelo espírito rancoroso
+de um gritador.  Entre seus movimentos horríveis
+e irregulares e as chamas saindo dos buracos em
+seus rostos, é difícil acreditar que essas
+coisas tenham sido humanas. Também conhecidas
+como ""lagartas"".",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,61,,0xfecc,,,Walnut Heads,Cabeças de nozes,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,62,,0x10168,,,"These geists have large, exposed
+brains, with tremendous intelligence
+and mental powers. They use their
+minds to create barriers, corralling
+their foes, and can also hurl objects
+of almost any size. The only way to
+cut through their mind games is to
+focus on them first, ignoring any other
+geists around them.","Esses geists têm cérebros grandes e expostos,
+com tremenda inteligência e poderes mentais.
+Eles usam suas mentes para criar barreiras,
+encurralando seus inimigos, e também podem
+arremessar objetos de quase qualquer tamanho. A
+única maneira de acabar com seus jogos mentais é
+focar neles primeiro, ignorando quaisquer outros
+geists ao seu redor.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,63,,0x108fc,,,Drago-Bat,Drago-Morcego,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,64,,0x10b04,,,"Code Name: Λ Lambda
+Name: Drago-Bat
+
+Despite its 250-meter length, this demon
+can fly at Mach 5 speed and reach
+altitudes comparable to an aircraft.
+It can release eye-like parasites to chew
+at planes until they fall apart. As long
+as this demon lives, humanity will not
+be able to take to the skies in safety.","Codinome: Λ Lambda
+Nome: Drago-Bat
+
+Apesar dos 250 metros de comprimento, voa a Mach
+5 e alcança altitudes de aeronaves. Libera
+parasitas semelhantes a olhos que devoram
+aviões. Enquanto viver, a humanidade não poderá
+voar em segurança.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,65,,0x111e4,,,Tri-Serpent,Tri-Serpente,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9950,66,,0x113bc,,,"Code Name: Ω Omega
+Name: Tri-Serpent
+
+A towering demon with three snakes
+in place of its left arm. It can hover,
+control fire, and create an
+impenetrable anti-magic field,
+which makes Alicia completely
+powerless against it.","Codinome: Ω Omega
+Nome: Tri-Serpent
+
+Demônio colossal com três serpentes no lugar do
+braço esquerdo. Pode flutuar, controlar fogo e
+criar um campo antimagia impenetrável, deixando
+Alicia sem poder contra ele.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,2,,0x958,,,"<col yellow>Basic Controls<col end>
+
+<col yellow>[Move]<col end>
+Move using <kico mcha>. Use <kico mcam> to
+adjust the camera.
+<col yellow>[Shoot]<col end>
+Pull <kico sht> to shoot. Click <kico zom> to switch
+between views.
+<col yellow>[Magic]<col end>
+Pressing <kico mgc> displays the magic ring.
+Press again for more spells.
+Press <ico key_a>, <ico key_b>, or <ico key_x> to use spells.
+Click <kico sqt> to dash.","<col yellow>Controles Básicos<col end>
+
+<col yellow>[Mover]<col end>
+Mova-se com <kico mcha> e ajuste a câmera com
+<kico mcam>.
+<col yellow>[Atirar]<col end>
+Pressione <kico sht> para atirar. Clique em <kico zom>
+para trocar a visão.
+<col yellow>[Magia]<col end>
+Pressione <kico mgc> para abrir o anel mágico.
+Pressione de novo para mais magias. Use
+<ico key_a>, <ico key_b> ou <ico key_x> para conjurar.
+Clique em <kico sqt> para correr.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,3,,0x140c,,,"2013 A.D.
+
+Disaster, war, plague,
+and an army of evil
+monsters. All the
+catastrophes wrought
+by demons have reduced
+humanity's numbers
+to under 1 billion.
+Everyone assumes that
+this is the end, but
+there have been rumors
+of a black-clad woman
+with a huge gun and
+demonic powers...","2013 d.C.
+ Desastre, guerra, praga e um exército de
+monstros malignos. Todas as catástrofes
+provocadas por demónios reduziram o número da
+humanidade para menos de mil milhões. Todos
+presumem que este é o fim, mas há rumores de uma
+mulher vestida de preto com uma arma enorme e
+poderes demoníacos...",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,4,,0x1bc0,,,"<col yellow>Magic<col end>
+
+<col yellow>[Using Magic]<col end>
+Press <kico mgc> to display the
+magic ring. There are
+3 ring levels. Press <ico key_lrm>
+to move between them.
+Press the corresponding
+button to use a spell.
+<col yellow>[Magic Power]<col end>
+Magic Power (MP)
+regenerates over time.
+Defeat enemies to
+increase the gauge's
+maximum limit.","<col yellow>Mágica<col end>
+ <col yellow>[Usando Magia]<col end>
+Pressione <kico mgc> para exibir Anel Mágico.
+Existem 3 níveis de toque. Pressione <ico key_lrm>
+para se mover entre eles. Pressione o botão
+correspondente para usar um feitiço.
+<col yellow>[Poder Mágico]<col end>
+Magic Power (MP) regenera com o tempo. Derrote
+inimigos para aumentar o limite máximo do
+medidor.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,5,,0x2594,,,"<col blue>Magic: Sacrifice<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Allows you to heal
+a dying person by
+giving them some of
+your blood. However,
+this will also drain
+Alicia's HP. The spell
+won't work unless hurt
+people are nearby.","<col blue>Mágica: Sacrifício<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+segundo toque. Pressione <ico key_b> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Permite que você cure uma pessoa que está
+morrendo, dando-lhe um pouco do seu sangue. No
+entanto, isso também irá drenar o HP do Alicia.
+O feitiço não funcionará a menos que haja
+pessoas feridas por perto.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,6,,0x2ed8,,,"<col blue>Magic: Ancient Wall<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Creates a magical wall
+useful for hiding from
+enemy fire or blocking
+narrow passages. The
+wall will disappear
+after it takes a
+certain amount of
+damage.","<col blue>Mágica: Muralha Ancestral<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_b> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Cria uma parede mágica útil para se esconder do
+fogo inimigo ou bloquear passagens estreitas. A
+parede desaparecerá depois de sofrer uma certa
+quantidade de dano.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,7,,0x3884,,,"<col blue>Magic: Element Shot 1<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Loads your gunrod with
+various types of magic
+bullets, depending on the
+gunrod's form at the time.
+<col yellow>[Machine Gun Form]<col end>
+Flame bullets burn for
+extra damage.","<col blue>Mágica: Disparo Elemental 1<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_a> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Carrega seu arma mágica com vários tipos de
+balas mágicas, dependendo da forma da arma
+mágica no momento. <col yellow>[Formulário de
+Metralhadora]<col end>
+Balas de fogo queimam causando dano extra.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,8,,0x4228,,,"<col sky>Results<col end>
+
+After clearing a stage, you will receive
+a certain number of skill points
+depending on how well you played.
+<col yellow>[Score]<col end>
+The total points you earned in the stage.
+Can be registered on the game's
+leaderboards.
+<col yellow>[Skill Points]<col end>
+Earned at the end of each level and
+used to buy upgrades.","<col sky>Resultados<col end>
+ Depois de passar de um estágio, você receberá
+um certo número de pontos de habilidade
+dependendo de quão bem você jogou.
+<col yellow>[Pontuação]<col end>
+O total de pontos que você ganhou na fase. Pode
+ser registrado nas tabelas de classificação do
+jogo. <col yellow>[Pontos de habilidade]<col end>
+Ganho no final de cada nível e usado para
+comprar upgrades.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,9,,0x4abc,,,"<col blue>Magic: Rose Spear<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+Throws a rose in the
+direction you are facing. 
+A succession of spikes
+will shoot up from the
+ground, impaling all enemies
+within a certain radius of 
+where the rose landed.","<col blue>Mágica: Lança de Rosas<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_x> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Joga uma rosa na direção que você está olhando.
+Uma sucessão de espinhos irá disparar do chão,
+empalando todos os inimigos dentro de um certo
+raio de onde a rosa pousou.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,10,,0x538c,,,"<col blue>Great Magic: Lightning<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Use the gunsight to
+pick a target, then
+pull <kico sht> to call down a
+powerful lightning bolt
+on that location.
+Consumes lots of MP.
+Can take out almost
+any foe with one hit.","<col blue>Grande Magia: Relâmpago<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+terceiro toque. Pressione <ico key_a> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Use a mira para escolher um alvo e, em seguida,
+puxe <kico sht> para invocar um poderoso raio
+naquele local. Consome muito MP. Pode eliminar
+quase qualquer inimigo com um golpe.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,11,,0x5d04,,,"<col blue>Magic: Willpower<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_a> to cast.
+<col yellow>[Spell Effect]<col end>
+Unleashes a wave of
+force that blasts back
+objects in front of
+you. Use it to break
+barricades and other
+obstacles, as well as
+to scatter enemies.","<col blue>Mágica: Força de Vontade<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+segundo toque. Pressione <ico key_a> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Libera uma onda de força que explode objetos à
+sua frente. Use-o para quebrar barricadas e
+outros obstáculos, bem como para dispersar
+inimigos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,12,,0x662c,,,"<col sky>Powering Up<col end>
+
+Use skill points to
+power up your gunrod,
+magic, or recovery rate.
+<col yellow>[Ability]<col end>
+Boosts Alicia's HP or MP
+recovery rate.
+<col yellow>[Gunrod]<col end>
+Upgrade or gain new
+types of gunrods. New
+gunrods add effects
+for Element Shot.
+<col yellow>[Witch Craft]<col end>
+Upgrade or gain magic.","<col sky>Ativando<col end>
+ Use pontos de habilidade para aumentar seu arma
+mágica, magia ou taxa de recuperação.
+<col yellow>[Habilidade]<col end>
+Aumenta a taxa de recuperação de HP ou MP do
+Alicia. <col yellow>[arma mágica]<col end>
+Atualize ou ganhe novos tipos de arma mágicas.
+Novos arma mágicas adicionam efeitos para
+Disparo Elemental. <col yellow>[Artesanato de
+Bruxa]<col end>
+Atualize ou ganhe magia.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,13,,0x6ecc,,,"<col blue>Great Magic: Tornado<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_b> to cast.
+<col yellow>[Spell Effect]<col end>
+Summons a giant tornado
+that blows everything
+in its path high into
+the air. Uses lots of
+MP, but can throw
+whole armies into
+disarray and deal
+widespread damage.","<col blue>Grande Magia: Tornado<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+terceiro toque. Pressione <ico key_b> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Invoca um tornado gigante que lança tudo em seu
+caminho para o alto. Usa muito MP, mas pode
+desorganizar exércitos inteiros e causar danos
+generalizados.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,14,,0x77c4,,,"<col blue>Magic: Ravens Panic<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle
+to the second ring. Press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+Summons a large horde
+of ravens to swarm
+over the enemy.
+Useful for slowing
+down fast enemies or
+disrupting large
+groups of foes.","<col blue>Mágica: Pânico dos Corvos<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+segundo toque. Pressione <ico key_x> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+Invoca uma grande horda de corvos para atacar o
+inimigo. Útil para desacelerar inimigos rápidos
+ou perturbar grandes grupos de inimigos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,15,,0x80f8,,,"<col yellow>[The Resistance]<col end>
+A militia made up of
+survivors from the U.S.
+Army and those who
+choose to fight rather
+than flee.
+
+<col yellow>[Maxwell]<col end>
+Became leader of the
+Resistance after his
+commander died. A good
+man who values his
+friends, he met Alicia
+during a mission to
+evacuate civilians.","<col yellow>[A Resistência]<col end>
+Uma milícia formada por sobreviventes do
+Exército dos EUA e por aqueles que optam por
+lutar em vez de fugir.
+ <col yellow>[Maxwell]<col end>
+Tornou-se líder da Resistência após a morte do
+seu comandante. Bom homem que valoriza seus
+amigos, conheceu Alicia durante uma missão de
+evacuação de civis.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,16,,0x8a40,,,"<col sky>Geists<col end>
+Souls of evil humans
+given form by a demon.
+They love to kill and
+terrify humans more
+than anything else.
+
+<col sky>Demons<col end>
+The source of all the
+disasters driving
+humanity towards
+extinction. Hundreds
+of different demons
+exist throughout the
+world.","<col sky>Geists<col end>
+Almas de humanos maus que receberam forma de um
+demônio. Eles adoram matar e aterrorizar os
+humanos mais do que qualquer outra coisa.
+ <col sky>Demônios<col end>
+A fonte de todos os desastres que levam a
+humanidade à extinção. Centenas de demônios
+diferentes existem em todo o mundo.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,17,,0x91f0,,,"<col blue>Great Magic: Meteor<col end>
+
+<col yellow>[How to Cast]<col end>
+Press <kico mgc> to bring up the magic
+ring, then press <ico key_lrm> to cycle to
+the third ring. Press <ico key_x> to cast.
+<col yellow>[Spell Effect]<col end>
+The ultimate spell, it calls down a shower
+of meteors that turns the area into a sea
+of flame. Uses lots of MP, but has
+the power to reduce everything in your
+immediate vicinity to ash.","<col blue>Grande Magia: Meteoro<col end>
+ <col yellow>[Como conjurar]<col end>
+Pressione <kico mgc> para abrir o Anel Mágico e, em
+seguida, pressione <ico key_lrm> para alternar para o
+terceiro toque. Pressione <ico key_x> para lançar.
+<col yellow>[Efeito de feitiço]<col end>
+O feitiço definitivo, ele invoca uma chuva de
+meteoros que transforma a área em um mar de
+chamas. Usa muito MP, mas tem o poder de reduzir
+tudo ao seu redor a cinzas.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9951,18,,0x9cc8,,,"<col blue>Magic: Element Shot 2<col end>
+
+<col yellow>[Shotgun Form]<col end>
+Wind shots fire a wave
+of force, knocking back
+foes in the area.
+<col yellow>[Cannon Form]<col end>
+Light bullets. Click <kico mcam>
+to zoom in and snipe
+foes from a distance.
+<col yellow>[Gatling Form]<col end>
+Lightning shots that can
+stun other enemies
+around the targeted
+enemy as well.","<col blue>Mágica: Disparo Elemental 2<col end>
+ <col yellow>[Formulário de Espingarda]<col end>
+Os tiros de vento disparam uma onda de força,
+repelindo os inimigos na área. <col yellow>[Forma de
+Canhão]<col end>
+Balas leves. Clique em <kico mcam>
+para ampliar e atirar em inimigos à distância.
+<col yellow>[Formulário Gatling]<col end>
+Tiros relâmpagos que também podem atordoar
+outros inimigos ao redor do inimigo alvo.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,1,,0xc68,,,"Turn
+subtitles
+ON or OFF.","Ative ou desative as
+legendas.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,2,,0xd58,,,"Turn
+tutorials
+ON or OFF.","Ative ou desative os
+tutoriais.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,3,,0xe38,,,"Turn
+autosave
+ON or OFF.","Ative ou desative o
+salvamento automático.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,4,,0xf44,,,"Adjust
+the volume
+of the BGM.","Ajuste o volume da música de
+fundo.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,5,,0x102c,,,"Adjust
+the volume
+of the SFX
+and voices.",Ajuste o volume do SFX e das vozes.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,6,,0x1130,,,"Change
+controller
+settings.","Altere as configurações do
+controlador.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,7,,0x1200,,,"Adjust
+screen
+brightness.",Ajuste o brilho da tela.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,8,,0x12c4,,,"Check the
+leaderboards.",Veja os placares.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,9,,0x139c,,,"Boost your
+abilities,
+gunrod, or
+magic.","Melhore suas habilidades, arma mágica
+ou magias.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,10,,0x149c,,,"Change
+Alicia's
+costume.","Troque a roupa de
+Alicia.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,11,,0x156c,,,"Save changes
+and exit
+Options.","Salve as alterações e saia das
+opções.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,12,,0x167c,,,"Configure
+keyboard/mouse
+layout.",Configure o teclado e o mouse.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,13,,0x175c,,,"Configure 
+game pad
+Buttons.","Configure os botões do
+controle.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,14,,0x1848,,,"Set camera
+and game pad 
+vibration functions.",Ajuste a câmera e a vibração do controle.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,15,,0x1970,,,"Return controls
+to default settings.",Restaure os controles padrão.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,16,,0x1aa4,,,"Save edited
+controls and
+exit config.","Salve os controles editados e saia da
+configuração.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,17,,0x1bb4,,,Move Alicia forward.,Mova Alicia para frente.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,18,,0x1c6c,,,"Move Alicia
+backwards.",Mova Alicia para trás.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,19,,0x1d40,,,"Move Alicia to the
+left.","Mova Alicia para a
+esquerda.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,20,,0x1e04,,,"Move Alicia to the
+right.","Mova Alicia para a
+direita.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,21,,0x1f18,,,"Display the magic ring
+or switch the ring
+level.",Mostre o anel mágico ou troque seu nível.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,22,,0x203c,,,Fire Alicia's gunrod.,Dispare o canhão de Alicia.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,23,,0x20d8,,,"Swing Alicia's gunrod
+at nearby enemies.","Golpeie inimigos próximos com a arma
+mágica de Alicia.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,24,,0x21e0,,,"Reload the current
+gunrod.","Recarregue a arma mágica
+atual.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,25,,0x2284,,,Dodge sideways.,Desvie para o lado.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,26,,0x230c,,,Crouch down.,Agache-se.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,27,,0x2378,,,"Zoom the camera in
+for precise aiming.","Aproxime a câmera para mirar com
+precisão.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,28,,0x24cc,,,"Open or close the
+magic ring.",Abra ou feche o anel mágico.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,29,,0x25f4,,,"Switch gunrods or,
+when the magic ring
+is open, ring levels.","Troque a arma mágica ou, com o anel mágico
+aberto, seu nível.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,30,,0x2794,,,"<col yellow>[With magic ring open]<col end>
+Cast spell marked X.","<col yellow>[Com anel
+mágico aberto]<col end>
+Lançar feitiço marcado
+com X.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,31,,0x2954,,,"<col yellow>[With magic ring open]<col end>
+Cast spell marked A.","<col yellow>[Com anel
+mágico aberto]<col end>
+Lançar feitiço marcado
+A.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,32,,0x2b18,,,"<col yellow>[With magic ring open]<col end>
+Cast spell marked B.","<col yellow>[Com anel
+mágico aberto]<col end>
+Lançar feitiço marcado
+B.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,33,,0x2ca8,,,"Display the pause
+menu.",Mostre o menu de pausa.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,34,,0x2d84,,,"Go into melee.
+<col yellow>[With magic ring open]<col end>
+Cast spell marked A.","Ataque corpo a corpo.
+<col yellow>[Com o anel mágico
+aberto]<col end>
+Lance a magia indicada por A.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,35,,0x2fc4,,,"Switch gunrods.
+<col yellow>[With magic ring open]<col end>
+Cast spell marked B.","Troque a arma mágica.
+<col yellow>[Com o anel mágico
+aberto]<col end>
+Lance a magia indicada por B.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,36,,0x31f8,,,"Reload current gunrod.
+<col yellow>[With magic ring open]<col end>
+Cast spell marked X.","Recarregue a arma mágica.
+<col yellow>[Com o anel mágico aberto]<col end>
+Lance a magia indicada por X.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,37,,0x3418,,,"<col yellow>[With magic ring open]<col end>
+Close magic ring.","<col yellow>[Com anel
+mágico aberto]<col end>
+Feche o anel mágico.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,38,,0x35ac,,,"Invert controls for
+tilting the camera.",Inverta o movimento vertical da câmera.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,39,,0x3690,,,"Invert controls for
+panning the camera.","Inverta o movimento horizontal da
+câmera.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,40,,0x37ac,,,Return controls to default settings?,Retornar os controles às configurações padrão?,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,41,,0x38e8,,,"Controls have been changed.
+Exit and undo changes?","Os controles foram alterados. Sair e desfazer
+alterações?",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,42,,0x3a30,,,KEYBOARD & MOUSE,TECLADO E MOUSE,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,43,,0x3aa4,,,GAME PAD,PAD DE JOGO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,44,,0x3ae4,,,MISC.,DIVERSOS.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,45,,0x3b24,,,DEFAULT,PADRÃO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,46,,0x3b68,,,EXIT,SAÍDA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,47,,0x3bc0,,,MOVE ALICIA,MOVE ALÍCIA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,48,,0x3c28,,,MOVE CAMERA,MOVER CÂMERA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,49,,0x3c94,,,MOVE ALICIA↑,MOVE ALÍCIA↑,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,50,,0x3d18,,,MOVE ALICIA↓,MOVE ALÍCIA↓,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,51,,0x3d9c,,,MOVE ALICIA←,MOVE ALÍCIA←,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,52,,0x3e20,,,MOVE ALICIA→,MOVER ALÍCIA→,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,53,,0x3e84,,,SHOOT,ATIRAR,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,54,,0x3ec4,,,DODGE,DESVIAR,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,55,,0x3f0c,,,ATTACK,ATAQUE,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,56,,0x3f64,,,SELECT WEAPON,SELECIONE ARMA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,57,,0x3fc4,,,RELOAD,RECARREGAR,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,58,,0x4010,,,CROUCH,AGACHADO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,59,,0x4054,,,ZOOM,ZOOM,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,60,,0x40b8,,,TOGGLE MAGIC RING,ALTERNAR ANEL MÁGICO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,61,,0x4154,,,CYCLE WEAPONS,ARMAS DE CICLO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,62,,0x41d0,,,CYCLE WEAPONS (BACK),ARMAS DE CICLO (VOLTAR),MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,63,,0x4274,,,CAST SPELL X,LANÇAR FEITIÇO X,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,64,,0x42f0,,,CAST SPELL A,LANÇAR FEITIÇO A,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,65,,0x436c,,,CAST SPELL B,LANÇAR FEITIÇO B,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,66,,0x43f8,,,CLOSE MAGIC RING,FECHAR ANEL MÁGICO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,67,,0x4498,,,CYCLE MAGIC RING,ANEL MÁGICO DE CICLO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,68,,0x4544,,,CYCLE MAGIC RING (BACK),ANEL MÁGICO DE CICLO (PARTE TRASEIRA),MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,69,,0x45f0,,,PAUSE,PAUSA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,70,,0x463c,,,LOOK UP/DOWN,OLHE PARA CIMA/PARA BAIXO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,71,,0x46bc,,,LOOK RIGHT/LEFT,OLHE PARA A DIREITA/ESQUERDA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,72,,0x4730,,,NORMAL,NORMAL,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,73,,0x4770,,,INVERT,INVERTIDO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,74,,0x47b8,,,Subtitles,Legendas,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,75,,0x4810,,,Tutorial,Tutorial,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,76,,0x4868,,,Auto Save,Salvamento automático,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,77,,0x48d8,,,BGM Volume,Volume da música musical,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,78,,0x493c,,,SFX/Voice Volume,SFX/Volume de voz,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,79,,0x49a4,,,Controller Config,Configuração do controlador,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,80,,0x4a0c,,,Brightness,Brilho,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,81,,0x4a5c,,,Leaderboards,Tabelas de classificação,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,82,,0x4abc,,,Power Up,Energize,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,83,,0x4b24,,,Change Costume,Mudar de fantasia,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,84,,0x4b6c,,,ON,LIGADO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,85,,0x4b84,,,OFF,DESLIGADO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,86,,0x4b9c,,,ON,LIGADO,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,87,,0x4bcc,,,Vibration,Vibração,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,88,,0x4c30,,,Turn Speed,Velocidade de giro,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,89,,0x4cd0,,,"Toggle controller
+vibration ON/OFF.","Ative ou desative a vibração do
+controle.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,90,,0x4dbc,,,"Adjust turn
+speed setting.","Ajuste a velocidade de
+giro.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,91,,0x4e7c,,,JPN,JPN,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,92,,0x4e94,,,ENG,ENG,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,93,,0x4eac,,,FRE,FRE,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,94,,0x4ec4,,,GER,GER,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,95,,0x4edc,,,ITA,ITA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,96,,0x4ef4,,,SPA,SPA,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,97,,0x4f30,,,Start a new game.,Comece um novo jogo.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,98,,0x5000,,,Resume a saved game.,Retomar um jogo salvo.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,99,,0x50cc,,,Pick a stage to start from.,Escolha um estágio para começar.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,100,,0x5184,,,Set various game options.,Defina várias opções de jogo.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,101,,0x524c,,,Start a concept mission.,Comece uma missão conceitual.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,102,,0x52f0,,,Exit the game.,Saia do jogo.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,103,,0x5358,,,G,G,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,104,,0x53f8,,,D,D,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,105,,0x54c0,,,R,R,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,106,,0x5550,,,L,L,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,107,,0x55ac,,,Japanese,japonês,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,108,,0x55ec,,,English,Inglês,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,109,,0x5624,,,French,Francês,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,110,,0x5664,,,German,Alemão,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,111,,0x569c,,,Italian,italiano,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,112,,0x56dc,,,Spanish,Espanhol,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,113,,0x5734,,,D,D,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,114,,0x58a4,,,Full screen,Tela cheia,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,115,,0x5904,,,Borderless window,Janela sem borda,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,116,,0x597c,,,Windowed,Janela,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,117,,0x59c8,,,Delete cloud save file,Excluir arquivo salvo na nuvem,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,118,,0x5ad4,,,"Would you like to delete
+the cloud save file?
+
+* Local save data will
+be deleted as well.","Excluir os dados salvos na nuvem?
+* Os dados locais também serão
+excluídos.",MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,119,,0x5cdc,,,Confirm,Confirmar,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,120,,0x5d28,,,S,S,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,121,,0x5dd4,,,S,S,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,122,,0x5e8c,,,M,M,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,123,,0x5f14,,,P,P,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,124,,0x6100,,,G,G,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,125,,0x61e0,,,M,M,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,126,,0x62d8,,,K,K,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,127,,0x645c,,,Mouse Bias,Viés do mouse,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,128,,0x64d4,,,Sets the sensitivity of the mouse.,Define a sensibilidade do mouse.,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,129,,0x65b8,,,M,M,MTL PT-BR aplicado; aguarda teste visual
+data/menu/9952,130,,0x663c,,,Unlimited,Ilimitado,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0xf40,,0x3da6,,"<col yellow>[ガイスト捜索戦]<col end>
+　
+３０分以内に隠れている５０体の敵を倒せ！","<col yellow>[Ｇｅｉｓｔ Ｓｅａｒｃｈ ａｎｄ Ｄｅｓｔｒｏｙ]<col end>
+　　
+Ｄｅｆｅａｔ ｔｈｅ 50 ｈｉｄｄｅｎ Ｇｅｉｓｔｓ ｗｉｔｈｉｎ
+30 ｍｉｎｕｔｅｓ!","<col yellow>[Caça aos Geists]<col end>
+Derrote os 50 geists escondidos em 30 minutos!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0xfa0,,0x4294,,"<col yellow>[クリア条件]<col end>
+　
+<col blue>５０体<col end>全ての敵を撃破、または
+制限時間<col blue>３０分<col end>の経過
+","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　　　　
+Ｅｌｉｍｉｎａｔｅ ａｌｌ <col blue>50<col end> Ｇｅｉｓｔｓ ａｎｄ ｓｕｒｖｉｖｅ
+ｕｎｔｉｌ ｔｈｅ <col blue>30 ｍｉｎｕｔｅｓ<col end> ｔｉｍｅ ｌｉｍｉｔ
+ｅｘｐｉｒｅｓ","<col yellow>[Objetivo da Missão]<col end>
+       Elimine todos os <col blue>50<col end> geists
+e sobreviva até o limite de <col blue>30
+minutos<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1000,,0x49f0,,"<col #ffca0000>以下の魔法は使用できません<col end>
+                                                           
+<col blue>Ｓａｃｒｉｆｉｃｅ<col end>
+<col blue>Tornado<col end>
+<col blue>Meteo<col end>","<col #ffca0000>Ｔｈｅ ｆｏｌｌｏｗｉｎｇ ｓｐｅｌｌｓ ｃａｎｎｏｔ ｂｅ ｕｓｅｄ：<col end>
+　　
+<col blue>Ｓａｃｒｉｆｉｃｅ<col end>
+<col blue>Ｔｏｒｎａｄｏ<col end>
+<col blue>Ｍｅｔｅｏｒ<col end>","<col #ffca0000>As seguintes magias não podem
+ser usadas:<col end>
+   <col blue>Sacrifício<col end>
+<col blue>Tornado<col end>
+<col blue>Meteororo<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1060,,0x4f44,,ゴールポイントへ向かってください,Ｐｌｅａｓｅ ｈｅａｄ ｔｏｗａｒｄｓ ｔｈｅ ｇｏａｌ.,"Por favor, vá em direção ao objetivo.",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x10c0,,0x50f1,,残り　１体,1 Ｌｅｆｔ,1 esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1120,,0x5160,,残り　２体,2 Ｌｅｆｔ,2 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1180,,0x51db,,残り　３体,3 Ｌｅｆｔ,3 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x11e0,,0x5256,,残り　４体,4 Ｌｅｆｔ,4 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1240,,0x52d1,,残り　５体,5 Ｌｅｆｔ,5 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x12a0,,0x534c,,残り　６体,6 Ｌｅｆｔ,6 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1300,,0x53c7,,残り　７体,7 Ｌｅｆｔ,7 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1360,,0x5442,,残り　８体,8 Ｌｅｆｔ,8 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x13c0,,0x54bd,,残り　９体,9 Ｌｅｆｔ,9 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1420,,0x553b,,残り　１０体,10 Ｌｅｆｔ,10 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1480,,0x55be,,残り　１１体,11 Ｌｅｆｔ,11 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x14e0,,0x5641,,残り　１２体,12 Ｌｅｆｔ,12 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1540,,0x56c4,,残り　１３体,13 Ｌｅｆｔ,13 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x15a0,,0x5747,,残り　１４体,14 Ｌｅｆｔ,14 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1600,,0x57ca,,残り　１５体,15 Ｌｅｆｔ,15 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1660,,0x584d,,残り　１６体,16 Ｌｅｆｔ,16 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x16c0,,0x58d0,,残り　１７体,17 Ｌｅｆｔ,17 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1720,,0x5953,,残り　１８体,18 Ｌｅｆｔ,18 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1780,,0x59d6,,残り　１９体,19 Ｌｅｆｔ,19 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x17e0,,0x5a59,,残り　２０体,20 Ｌｅｆｔ,20 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1840,,0x5adc,,残り　２１体,21 Ｌｅｆｔ,21 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x18a0,,0x5b5f,,残り　２２体,22 Ｌｅｆｔ,22 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1900,,0x5be2,,残り　２３体,23 Ｌｅｆｔ,23 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1960,,0x5c65,,残り　２４体,24 Ｌｅｆｔ,24 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x19c0,,0x5ce8,,残り　２５体,25 Ｌｅｆｔ,25 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1a20,,0x5d6b,,残り　２６体,26 Ｌｅｆｔ,26 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1a80,,0x5dee,,残り　２７体,27 Ｌｅｆｔ,27 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1ae0,,0x5e71,,残り　２８体,28 Ｌｅｆｔ,28 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1b40,,0x5ef4,,残り　２９体,29 Ｌｅｆｔ,29 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1ba0,,0x5f77,,残り　３０体,30 Ｌｅｆｔ,30 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1c00,,0x5ffa,,残り　３１体,31 Ｌｅｆｔ,31 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1c60,,0x607d,,残り　３２体,32 Ｌｅｆｔ,32 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1cc0,,0x6100,,残り　３３体,33 Ｌｅｆｔ,33 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1d20,,0x6183,,残り　３４体,34 Ｌｅｆｔ,34 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1d80,,0x6206,,残り　３５体,35 Ｌｅｆｔ,35 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1de0,,0x6289,,残り　３６体,36 Ｌｅｆｔ,36 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1e40,,0x630c,,残り　３７体,37 Ｌｅｆｔ,37 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1ea0,,0x638f,,残り　３８体,38 Ｌｅｆｔ,38 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1f00,,0x6412,,残り　３９体,39 Ｌｅｆｔ,39 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1f60,,0x6495,,残り　４０体,40 Ｌｅｆｔ,40 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x1fc0,,0x6518,,残り　４１体,41 Ｌｅｆｔ,41 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2020,,0x659b,,残り　４２体,42 Ｌｅｆｔ,42 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2080,,0x661e,,残り　４３体,43 Ｌｅｆｔ,43 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x20e0,,0x66a1,,残り　４４体,44 Ｌｅｆｔ,44 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2140,,0x6724,,残り　４５体,45 Ｌｅｆｔ,45 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x21a0,,0x67a7,,残り　４６体,46 Ｌｅｆｔ,46 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2200,,0x682a,,残り　４７体,47 Ｌｅｆｔ,47 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2260,,0x68ad,,残り　４８体,48 Ｌｅｆｔ,48 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x22c0,,0x6930,,残り　４９体,49 Ｌｅｆｔ,49 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2320,,0x69b3,,残り　５０体,50 Ｌｅｆｔ,50 restantes,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2380,,0x6a36,,残り　５１体,51 Ｌｅｆｔ,51 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x23e0,,0x6ab9,,残り　５２体,52 Ｌｅｆｔ,52 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2440,,0x6b3c,,残り　５３体,53 Ｌｅｆｔ,53 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x24a0,,0x6bbf,,残り　５４体,54 Ｌｅｆｔ,54 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2500,,0x6c42,,残り　５５体,55 Ｌｅｆｔ,55 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2560,,0x6cc5,,残り　５６体,56 Ｌｅｆｔ,56 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x25c0,,0x6d48,,残り　５７体,57 Ｌｅｆｔ,57 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2620,,0x6dcb,,残り　５８体,58 Ｌｅｆｔ,58 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2680,,0x6e4e,,残り　５９体,59 Ｌｅｆｔ,59 Esquerda,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x26e0,,0x6ef2,,<col #ffca0000>ＴＩＭＥ　ＯＶＥＲ<col end>,<col #ffca0000>Time OVER<col end>,<col #ffca0000>TEMPO!<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2740,,0x7006,,<col #ffca0000>１秒<col end>,<col #ffca0000>1 Ｓｅｃｏｎｄ<col end>,<col #ffca0000>1 Segundo<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x27a0,,0x7112,,<col #ffca0000>２秒<col end>,<col #ffca0000>2 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>2 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2800,,0x7228,,<col #ffca0000>３秒<col end>,<col #ffca0000>3 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>3 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2860,,0x733e,,<col #ffca0000>４秒<col end>,<col #ffca0000>4 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>4 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x28c0,,0x7454,,<col #ffca0000>５秒<col end>,<col #ffca0000>5 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>5 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2920,,0x756a,,<col #ffca0000>６秒<col end>,<col #ffca0000>6 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>6 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2980,,0x7680,,<col #ffca0000>７秒<col end>,<col #ffca0000>7 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>7 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x29e0,,0x7796,,<col #ffca0000>８秒<col end>,<col #ffca0000>8 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>8 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2a40,,0x78ac,,<col #ffca0000>９秒<col end>,<col #ffca0000>9 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>9 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2aa0,,0x79c5,,<col #ffca0000>１０秒<col end>,<col #ffca0000>10 Ｓｅｃｏｎｄs<col end>,<col #ffca0000>10 Segundos<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2b00,,0x7ae6,,<col #ffca0000>２５分前<col end>,<col #ffca0000>25 Ｍｉｎｕｔｅｓ Ｌｅｆｔ<col end>,<col #ffca0000>25 minutos restantes<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2b60,,0x7c40,,<col #ffca0000>２０分前<col end>,<col #ffca0000>20 Ｍｉｎｕｔｅｓ Ｌｅｆｔ<col end>,<col #ffca0000>20 minutos restantes<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2bc0,,0x7d9a,,<col #ffca0000>１５分前<col end>,<col #ffca0000>15 Ｍｉｎｕｔｅｓ Ｌｅｆｔ<col end>,<col #ffca0000>15 minutos restantes<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2c20,,0x7ef2,,<col #ffca0000>1０分前<col end>,<col #ffca0000>10 Ｍｉｎｕｔｅｓ Ｌｅｆｔ<col end>,<col #ffca0000>10 minutos restantes<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cm00_00.cpr,slot@0x2c80,,0x8049,,<col #ffca0000>５分前<col end>,<col #ffca0000>5 Ｍｉｎｕｔｅｓ Ｌｅｆｔ<col end>,<col #ffca0000>5 minutos restantes<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm00_00/cmtxt.cpr,slot@0x260,,0x71f,,ガイスト捜索戦,Ｇｅｉｓｔ Ｓｅａｒｃｈ and Ｄｅｓｔｒｏｙ,Geist Pesquisa e Destruição,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm01_00/cm01_00.cpr,slot@0x2e0,,0x51f,,"<col yellow>[ワンショットキル]<col end>
+　
+敵の攻撃を一撃も受けることなく、目的の場所へ向かえ！","<col yellow>[Ｏｎｅ Ｓｈｏｔ Ｋｉｌｌ]<col end>
+　　
+Ｍａｋｅ ｉｔ ｔｏ ｔｈｅ ｇｏａｌ ａｒｅａ ｗｉｔｈｏｕｔ
+ｔａｋｉｎｇ ａ ｓｉｎｇｌｅ ｈｉｔ ｆｒｏｍ ｔｈｅ ｅｎｅｍｙ!","<col yellow>[Morte com um Tiro]<col end>
+Chegue ao destino sem receber nenhum golpe
+inimigo!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm01_00/cm01_00.cpr,slot@0x340,,0xac5,,"<col yellow>[クリア条件]<col end>
+　
+ゴールターゲットへの到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　
+Ｒｅａｃｈ ｔｈｅ ｇｏａｌ ａｒｅａ","<col yellow>[Objetivo da
+Missão]<col end>
+   Chegue à área de
+destino",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm01_00/cm01_00.cpr,slot@0x3a0,,0xe63,,"<col #ffca0000>以下の魔法は使用できません<col end>
+　
+<col blue>Will Power<col end>
+<col blue>Tornado<col end>
+<col blue>Thunder<col end>
+<col blue>Meteo<col end>","<col #ffca0000>Ｔｈｅ ｆｏｌｌｏｗｉｎｇ ｓｐｅｌｌｓ ｃａｎｎｏｔ ｂｅ ｕｓｅｄ：<col end>
+　　
+<col blue>Ｗｉｌｌ Ｐｏｗｅｒ<col end>
+<col blue>Ｔｏｒｎａｄｏ<col end>
+<col blue>Ｌｉｇｈｔｎｉｎｇ<col end>
+<col blue>Ｍｅｔｅｏｒ<col end>","<col #ffca0000>As seguintes magias não podem
+ser usadas:<col end>
+   <col blue>Força de Vontade<col end>
+<col blue>Tornado<col end>
+<col blue>Relâmpago<col end>
+<col blue>Meteororo<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm01_00/cmtxt.cpr,slot@0x260,,0x722,,ワンショットキル,Ｏｎｅ Ｓｈｏｔ Ｋｉｌｌ,Morte com um tiro,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm02_00/cm02_00.cpr,slot@0x360,,0x5af,,"<col yellow>[芋虫の街]<col end>
+
+ワームマンが巣食う街を駆けめぐり、ワームマンを駆逐し
+目的の場所へ向かえ！","<col yellow>[Ｃａｔｅｒｐｉｌｌａｒ Ｃｉｔｙ]<col end>
+　　　
+Ｒｕｎ ｔｈｒｏｕｇｈ ｔｈｅ ｓｔｒｅｅｔｓ ｅｘｔｅｒｍｉｎａｔｉｎｇ
+Ｗｏｒｍ Ｍｅｎ ａｓ ｙｏｕ ｇｏ ｕｎｔｉｌ ｙｏｕ ｒｅａｃｈ
+ｔｈｅ ｇｏａｌ ａｒｅａ!","<col yellow>[Cidade das Lagartas]<col end>
+Avance pelas ruas exterminando Homens-Verme até
+chegar ao destino!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm02_00/cm02_00.cpr,slot@0x3c0,,0xc04,,"<col yellow>[クリア条件]<col end>
+
+ゴールターゲットへの到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　
+Ｒｅａｃｈ ｔｈｅ ｇｏａｌ ａｒｅａ","<col yellow>[Objetivo da
+Missão]<col end>
+   Chegue à área de
+destino",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm02_00/cm02_00.cpr,slot@0x420,,0xf4b,,"<col #ffca0000>以下の魔法は使用できません<col end>
+
+<col blue>Meteo<col end>","<col #ffca0000>Ｔｈｅ ｆｏｌｌｏｗｉｎｇ ｓｐｅｌｌ ｃａｎｎｏｔ ｂｅ ｕｓｅｄ：<col end>
+　　　　　　　　　　　　
+<col blue>Ｍｅｔｅｏ<col end>","<col #ffca0000>A seguinte magia não pode
+ser usada:<col end>
+             <col blue>Meteoro<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm02_00/cmtxt.cpr,slot@0x260,,0x716,,芋虫の街,Ｃａｔｅｒｐｉｌｌａｒ Ｃｉｔｙ,Cidade da Lagarta,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x51f4,,0x16bab,,"<col yellow>[７ミニッツ]<col end>
+　
+時限爆弾作動、制限時間内に空港の外で待機している
+レジスタンスと合流せよ！","<col yellow>[7 Ｍｉｎｕｔｅｓ]<col end>
+　　
+Ｉｎ ｔｈｉｓ ｔｉｍｅ ｂｏｍｂ ｏｐｅｒａｔｉｏｎ, ｍｅｅｔ
+ｕｐ ｗｉｔｈ ｔｈｅ Ｒｅｓｉｓｔａｎｃｅ ｗａｉｔｉｎｇ
+ｏｕｔｓｉｄｅ ｏｆ ｔｈｅ ａｉｒｐｏｒｔ!","<col yellow>[7 Minutos]<col end>
+Nesta operação contra o tempo, encontre a
+Resistência do lado de fora do aeroporto!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5254,,0x17273,,"<col yellow>[クリア条件]<col end>
+　
+制限時間<col blue>７分以内<col end>にゴールターゲットへの到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　
+Ｒｅａｃｈ ｔｈｅ ｇｏａｌ ａｒｅａ <col blue>ｗｉｔｈｉｎ ｔｈｅ
+7 ｍｉｎｕｔｅ<col end> ｔｉｍｅ ｌｉｍｉｔ","<col yellow>[Objetivo da Missão]<col end>
+   Chegue à área de destino <col blue>dentro de 7
+minutos<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x52b4,,0x1777b,,<col #ffca0000>ＴＩＭＥ　ＯＶＥＲ<col end>,<col #ffca0000>Ｔｉｍｅ ＯＶＥＲ<col end>,<col #ffca0000>TEMPO ESGOTADO<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5314,,0x17880,,<col #ffca0000>0:00<col end>,<col #ffca0000>0:00<col end>,<col #ffca0000>0:00<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5374,,0x1789d,,<col #ffca0000>0:01<col end>,<col #ffca0000>0:01<col end>,<col #ffca0000>0:01<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x53d4,,0x178ba,,<col #ffca0000>0:02<col end>,<col #ffca0000>0:02<col end>,<col #ffca0000>0:02<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5434,,0x178d7,,<col #ffca0000>0:03<col end>,<col #ffca0000>0:03<col end>,<col #ffca0000>0:03<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5494,,0x178f4,,<col #ffca0000>0:04<col end>,<col #ffca0000>0:04<col end>,<col #ffca0000>0:04<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x54f4,,0x17911,,<col #ffca0000>0:05<col end>,<col #ffca0000>0:05<col end>,<col #ffca0000>0:05<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5554,,0x1792e,,<col #ffca0000>0:06<col end>,<col #ffca0000>0:06<col end>,<col #ffca0000>0:06<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x55b4,,0x1794b,,<col #ffca0000>0:07<col end>,<col #ffca0000>0:07<col end>,<col #ffca0000>0:07<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5614,,0x17968,,<col #ffca0000>0:08<col end>,<col #ffca0000>0:08<col end>,<col #ffca0000>0:08<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5674,,0x17985,,<col #ffca0000>0:09<col end>,<col #ffca0000>0:09<col end>,<col #ffca0000>0:09<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x56d4,,0x179a2,,<col #ffca0000>0:10<col end>,<col #ffca0000>0:10<col end>,<col #ffca0000>0:10<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5734,,0x179bf,,<col #ffff6600>0:11<col end>,<col #ffff6600>0:11<col end>,<col #ffff6600>0:11<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5794,,0x179dc,,<col #ffff6600>0:12<col end>,<col #ffff6600>0:12<col end>,<col #ffff6600>0:12<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x57f4,,0x179f9,,<col #ffff6600>0:13<col end>,<col #ffff6600>0:13<col end>,<col #ffff6600>0:13<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5854,,0x17a16,,<col #ffff6600>0:14<col end>,<col #ffff6600>0:14<col end>,<col #ffff6600>0:14<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x58b4,,0x17a33,,<col #ffff6600>0:15<col end>,<col #ffff6600>0:15<col end>,<col #ffff6600>0:15<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5914,,0x17a50,,<col #ffff6600>0:16<col end>,<col #ffff6600>0:16<col end>,<col #ffff6600>0:16<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5974,,0x17a6d,,<col #ffff6600>0:17<col end>,<col #ffff6600>0:17<col end>,<col #ffff6600>0:17<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x59d4,,0x17a8a,,<col #ffff6600>0:18<col end>,<col #ffff6600>0:18<col end>,<col #ffff6600>0:18<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5a34,,0x17aa7,,<col #ffff6600>0:19<col end>,<col #ffff6600>0:19<col end>,<col #ffff6600>0:19<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5a94,,0x17ac4,,<col #ffff6600>0:20<col end>,<col #ffff6600>0:20<col end>,<col #ffff6600>0:20<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5af4,,0x17ae1,,<col #ffff6600>0:21<col end>,<col #ffff6600>0:21<col end>,<col #ffff6600>0:21<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5b54,,0x17afe,,<col #ffff6600>0:22<col end>,<col #ffff6600>0:22<col end>,<col #ffff6600>0:22<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5bb4,,0x17b1b,,<col #ffff6600>0:23<col end>,<col #ffff6600>0:23<col end>,<col #ffff6600>0:23<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5c14,,0x17b38,,<col #ffff6600>0:24<col end>,<col #ffff6600>0:24<col end>,<col #ffff6600>0:24<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5c74,,0x17b55,,<col #ffff6600>0:25<col end>,<col #ffff6600>0:25<col end>,<col #ffff6600>0:25<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5cd4,,0x17b72,,<col #ffff6600>0:26<col end>,<col #ffff6600>0:26<col end>,<col #ffff6600>0:26<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5d34,,0x17b8f,,<col #ffff6600>0:27<col end>,<col #ffff6600>0:27<col end>,<col #ffff6600>0:27<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5d94,,0x17bac,,<col #ffff6600>0:28<col end>,<col #ffff6600>0:28<col end>,<col #ffff6600>0:28<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5df4,,0x17bc9,,<col #ffff6600>0:29<col end>,<col #ffff6600>0:29<col end>,<col #ffff6600>0:29<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5e54,,0x17be6,,<col #ffff9900>0:30<col end>,<col #ffff9900>0:30<col end>,<col #ffff9900>0:30<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5eb4,,0x17c03,,<col #ffff9900>0:31<col end>,<col #ffff9900>0:31<col end>,<col #ffff9900>0:31<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5f14,,0x17c20,,<col #ffff9900>0:32<col end>,<col #ffff9900>0:32<col end>,<col #ffff9900>0:32<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5f74,,0x17c3d,,<col #ffff9900>0:33<col end>,<col #ffff9900>0:33<col end>,<col #ffff9900>0:33<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x5fd4,,0x17c5a,,<col #ffff9900>0:34<col end>,<col #ffff9900>0:34<col end>,<col #ffff9900>0:34<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6034,,0x17c77,,<col #ffff9900>0:35<col end>,<col #ffff9900>0:35<col end>,<col #ffff9900>0:35<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6094,,0x17c94,,<col #ffff9900>0:36<col end>,<col #ffff9900>0:36<col end>,<col #ffff9900>0:36<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x60f4,,0x17cb1,,<col #ffff9900>0:37<col end>,<col #ffff9900>0:37<col end>,<col #ffff9900>0:37<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6154,,0x17cce,,<col #ffff9900>0:38<col end>,<col #ffff9900>0:38<col end>,<col #ffff9900>0:38<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x61b4,,0x17ceb,,<col #ffff9900>0:39<col end>,<col #ffff9900>0:39<col end>,<col #ffff9900>0:39<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6214,,0x17d08,,<col #ffff9900>0:40<col end>,<col #ffff9900>0:40<col end>,<col #ffff9900>0:40<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6274,,0x17d25,,<col #ffff9900>0:41<col end>,<col #ffff9900>0:41<col end>,<col #ffff9900>0:41<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x62d4,,0x17d42,,<col #ffff9900>0:42<col end>,<col #ffff9900>0:42<col end>,<col #ffff9900>0:42<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6334,,0x17d5f,,<col #ffff9900>0:43<col end>,<col #ffff9900>0:43<col end>,<col #ffff9900>0:43<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6394,,0x17d7c,,<col #ffff9900>0:44<col end>,<col #ffff9900>0:44<col end>,<col #ffff9900>0:44<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x63f4,,0x17d99,,<col #ffff9900>0:45<col end>,<col #ffff9900>0:45<col end>,<col #ffff9900>0:45<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6454,,0x17db6,,<col #ffff9900>0:46<col end>,<col #ffff9900>0:46<col end>,<col #ffff9900>0:46<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x64b4,,0x17dd3,,<col #ffff9900>0:47<col end>,<col #ffff9900>0:47<col end>,<col #ffff9900>0:47<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6514,,0x17df0,,<col #ffff9900>0:48<col end>,<col #ffff9900>0:48<col end>,<col #ffff9900>0:48<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6574,,0x17e0d,,<col #ffff9900>0:49<col end>,<col #ffff9900>0:49<col end>,<col #ffff9900>0:49<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x65d4,,0x17e2a,,<col #ffff9900>0:50<col end>,<col #ffff9900>0:50<col end>,<col #ffff9900>0:50<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6634,,0x17e47,,<col #ffff9900>0:51<col end>,<col #ffff9900>0:51<col end>,<col #ffff9900>0:51<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6694,,0x17e64,,<col #ffff9900>0:52<col end>,<col #ffff9900>0:52<col end>,<col #ffff9900>0:52<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x66f4,,0x17e81,,<col #ffff9900>0:53<col end>,<col #ffff9900>0:53<col end>,<col #ffff9900>0:53<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6754,,0x17e9e,,<col #ffff9900>0:54<col end>,<col #ffff9900>0:54<col end>,<col #ffff9900>0:54<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x67b4,,0x17ebb,,<col #ffff9900>0:55<col end>,<col #ffff9900>0:55<col end>,<col #ffff9900>0:55<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6814,,0x17ed8,,<col #ffff9900>0:56<col end>,<col #ffff9900>0:56<col end>,<col #ffff9900>0:56<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6874,,0x17ef5,,<col #ffff9900>0:57<col end>,<col #ffff9900>0:57<col end>,<col #ffff9900>0:57<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x68d4,,0x17f12,,<col #ffff9900>0:58<col end>,<col #ffff9900>0:58<col end>,<col #ffff9900>0:58<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cm03_00.cpr,slot@0x6934,,0x17f2f,,<col #ffff9900>0:59<col end>,<col #ffff9900>0:59<col end>,<col #ffff9900>0:59<col end>,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm03_00/cmtxt.cpr,slot@0x260,,0x717,,7ミニッツ,7 Ｍｉｎｕｔｅｓ,7 minutos,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm04_00/cm04_00.cpr,slot@0x3a0,,0x5dc,,"<col yellow>[ダイナマイトビューティー]<col end>
+　
+大量に配置された爆発物を駆使して敵を倒せ！","<col yellow>[Ｄｙｎａｍｉｔｅ Ｂｅａｕｔｙ]<col end>
+　　
+Ｕｓｅ ｔｈｅ ｌａｒｇｅ ａｍｏｕｎｔｓ ｏｆ ｅｘｐｌｏｓｉｖｅｓ
+ｓｃａｔｔｅｒｅｄ ｅｖｅｒｙｗｈｅｒｅ ｔｏ ｄｅｆｅａｔ ｔｈｅ
+ｅｎｅｍｉｅｓ!","<col yellow>[Beleza Explosiva]<col end>
+Use os explosivos espalhados pelo local para
+derrotar os inimigos!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm04_00/cm04_00.cpr,slot@0x400,,0xc3c,,"<col yellow>[クリア条件]<col end>
+　
+全ての<col blue>ウォルナッツヘッド<col end>を倒す","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　
+Ｄｅｆｅａｔ ａｌｌ ｏｆ ｔｈｅ <col blue>Ｗａｌｎｕｔ Ｈｅａｄｓ<col end>","<col yellow>[Objetivo da
+Missão]<col end>
+   Derrote todos os
+<col blue>Cabeças de Noz<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm04_00/cm04_00.cpr,slot@0x460,,0x10b7,,"<col #ffca0000>以下の魔法は使用できません<col end>
+　　
+<col blue>Element Shot<col end>
+<col blue>Rose Spear<col end>
+<col blue>Ravens Panic<col end>
+<col blue>Tornado<col end>
+<col blue>Thunder<col end>
+<col blue>Meteo<col end>","<col #ffca0000>Ｔｈｅ ｆｏｌｌｏｗｉｎｇ ｓｐｅｌｌｓ ｃａｎｎｏｔ ｂｅ ｕｓｅｄ：<col end>
+　　
+<col blue>Ｅｌｅｍｅｎｔ Ｓｈｏｔ<col end>
+<col blue>Ｒｏｓｅ Ｓｐｅａｒ<col end>
+<col blue>Ｒａｖｅｎｓ Ｐａｎｉｃ<col end>
+<col blue>Ｔｏｒｎａｄｏ<col end>
+<col blue>Ｌｉｇｈｔｉｎｉｎｇ<col end>
+<col blue>Ｍｅｔｅｏｒ<col end>","<col #ffca0000>As seguintes magias não podem
+ser usadas:<col end>
+   <col blue>Disparo Elemental<col end>
+<col blue>Lança de Rosas<col end>
+<col blue>Pânico dos Corvos<col end>
+<col blue>Tornado<col end>
+<col blue>Relâmpago<col end>
+<col blue>Meteororo<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm04_00/cmtxt.cpr,slot@0x260,,0x72e,,ダイナマイトビューティー,Ｄｙｎａｍｉｔｅ Ｂｅａｕｔｙ,Beleza Dinamite,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm05_00/cm05_00.cpr,slot@0x38c,,0x548,,"<col yellow>[エンドレス]<col end>
+
+この地に増殖し続けるガイストを倒し
+その原因であるターゲットを抹殺せよ！","<col yellow>[Ｅｎｄｌｅｓｓ]<col end>
+　　　
+Ｄｅｆｅａｔ ｔｈｅ ｅｎｄｌｅｓｓ ｓｔｒｅａｍ ｏｆ Ｇｅｉｓｔｓ
+ｂｙ ｄｅｓｔｒｏｙｉｎｇ ｔｈｅｉｒ ｓｏｕｒｃｅ!","<col yellow>[Sem Fim]<col end>
+Detenha o fluxo interminável de geists
+destruindo sua origem!",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm05_00/cm05_00.cpr,slot@0x3ec,,0xaa3,,"<col yellow>[クリア条件]<col end>
+
+ターゲットの<col blue>ウォルナッツヘッド<col end>を倒す","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　
+Ｄｅｆｅａｔ ｔｈｅ ｔａｒｇｅｔ <col blue>Ｗａｌｎｕｔ Ｈｅａｄ<col end>","<col yellow>[Objetivo da
+Missão]<col end>
+    Derrote o alvo <col blue>Cabeça
+de Noz<col end>",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm05_00/cmtxt.cpr,slot@0x260,,0x719,,エンドレス,Ｅｎｄｌｅｓｓ,Sem fim,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm16_00/cm16_00.cpr,slot@0x38c,,0x541,,"<col yellow>[「翻る黒衣」　エクストラステージ]<col end>
+　
+「翻る黒衣」のステージを再構成したものです","<col yellow>[""Ｃｌａｄ ｉｎ Ｓｔｒｅａｍｉｎｇ Ｂｌａｃｋ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""Ｃｌａｄ ｉｎ Ｓｔｒｅａｍｉｎｇ Ｂｌａｃｋ""","<col yellow>[""Vestida de Negro"" Edição Extra]<col end>
+    Uma nova versão da fase ""Vestida de Negro""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm16_00/cm16_00.cpr,slot@0x3ec,,0xa79,,"<col yellow>[クリア条件]<col end>
+　
+都市へとつながる橋の結界開放","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　
+Ｏｐｅｎ ｔｈｅ ｂａｒｒｉｅｒ ｏｎ ｔｈｅ
+ｂｒｉｄｇｅ ｔｏ ｔｈｅ ｃｉｔｙ","<col yellow>[Objetivo da Missão]<col end>
+    Remova a barreira na ponte para a cidade",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm16_00/cmtxt.cpr,slot@0x260,,0x732,,"翻る黒衣
+エクストラステージ","Ｃｌａｄ ｉｎ Ｓｔｒｅａｍｉｎｇ Ｂｌａｃｋ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ",Edição Extra Vestida de Negro,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm17_00/cm17_00.cpr,slot@0x38c,,0x53b,,"<col yellow>[「叫ぶ街」　エクストラステージ]<col end>
+　
+「叫ぶ街」のステージを再構成したものです","<col yellow>[""Ｃｉｔｙ ｏｆ Ｓｃｒｅａｍｓ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""Ｃｉｔｙ ｏｆ Ｓｃｒｅａｍｓ""","<col yellow>[""Cidade dos Gritos"" Edição Extra]<col end>
+    Uma nova versão da fase ""Cidade dos Gritos""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm17_00/cm17_00.cpr,slot@0x3ec,,0xaa1,,"<col yellow>[クリア条件]<col end>
+　
+都市最深部にあるマンホールへの到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　
+Ｒｅａｃｈ ｔｈｅ ｍａｎｈｏｌｅ ｄｅｅｐ ｉｎｓｉｄｅ
+ｔｈｅ ｃｉｔｙ","<col yellow>[Objetivo da Missão]<col end>
+    Chegue ao bueiro no interior da cidade",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm17_00/cmtxt.cpr,slot@0x260,,0x72f,,"叫ぶ街
+エクストラステージ","Ｃｉｔｙ ｏｆ Ｓｃｒｅａｍｓ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ","Edição Extra Cidade dos
+Gritos",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm18_00/cm18_00.cpr,slot@0x80c,,0x9d7,,"<col yellow>[「炎上１００００tf」　エクストラステージ]<col end>
+　
+「炎上１００００tf」のステージを再構成したものです","<col yellow>[""10,000ｆｔ ｏｆ Ｆｌａｍｅｓ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""10,000ｆｔ ｏｆ Ｆｌａｍｅｓ""","<col yellow>[""3.000 metros em Chamas"" Edição
+Extra]<col end>
+   Uma nova versão da fase ""3.000 metros em
+Chamas""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm18_00/cm18_00.cpr,slot@0x86c,,0xf19,,"<col yellow>[クリア条件]<col end>
+　
+空港からの脱出","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　　
+Ｅｓｃａｐｅ ｆｒｏｍ ｔｈｅ ａｉｒｐｏｒｔ","<col yellow>[Objetivo da
+Missão]<col end>
+     Fuja do aeroporto",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm18_00/cmtxt.cpr,slot@0x260,,0x737,,"炎上10000ｆｔ
+エクストラステージ","10,000 ｆｔ ｏｆ Ｆｌａｍｅｓ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ","10.000 pés de Flames Extra
+Edition",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm19_00/cm19_00.cpr,slot@0x6cc,,0x881,,"<col yellow>[「暁の渓谷」　エクストラステージ]<col end>
+　
+「暁の渓谷」のステージを再構成したものです","<col yellow>[""Ｄａｗｎ ｉｎ ｔｈｅ Ｖａｌｌｅｙ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""Ｄａｗｎ ｉｎ ｔｈｅ Ｖａｌｌｅｙ""","<col yellow>[""Amanhecer no Vale"" Edição Extra]<col end>
+     Uma nova versão da fase ""Amanhecer no Vale""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm19_00/cm19_00.cpr,slot@0x72c,,0xdcf,,"<col yellow>[クリア条件]<col end>
+　
+レジスタンス基地本部への到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　　
+Ｒｅａｃｈ ｔｈｅ Ｒｅｓｉｓｔａｎｃｅ ｂａｓｅ","<col yellow>[Objetivo da
+Missão]<col end>
+     Chegue à base da
+Resistência",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm19_00/cmtxt.cpr,slot@0x260,,0x732,,"暁の渓谷
+エクストラステージ","Ｄａｗｎ ｉｎ ｔｈｅ Ｖａｌｌｅｙ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ",Edição Extra Amanhecer no Vale,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm20_00/cm20_00.cpr,slot@0x50c,,0x6c7,,"<col yellow>[「繋がれた魂」　エクストラステージ]<col end>
+　
+「繋がれた魂」のステージを再構成したものです","<col yellow>[""Ｔｈｅ Ｂｏｕｎｄ Ｓｏｕｌ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""Ｔｈｅ Ｂｏｕｎｄ Ｓｏｕｌ""","<col yellow>[""A Alma Acorrentada"" Edição
+Extra]<col end>
+     Uma nova versão da fase ""A Alma
+Acorrentada""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm20_00/cm20_00.cpr,slot@0x56c,,0xbf9,,"<col yellow>[クリア条件]<col end>
+　
+儀式の森、最深部への到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　
+Ｒｅａｃｈ ｔｈｅ ｄｅｅｐｅｓｔ ｐａｒｔ ｏｆ ｔｈｅ ｆｏｒｅｓｔ
+ｗｈｅｒｅ ｔｈｅ ｒｉｔｕａｌ ｔｏｏｋ ｐｌａｃｅ","<col yellow>[Objetivo da Missão]<col end>
+    Chegue ao fundo da floresta onde ocorreu o
+ritual",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm20_00/cmtxt.cpr,slot@0x260,,0x735,,"繋がれた魂
+エクストラステージ","Ｔｈｅ Ｂｏｕｎｄ Ｓｏｕｌ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ","Edição Extra A Alma
+Acorrentada",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm21_00/cm21_00.cpr,slot@0x4cc,,0x687,,"<col yellow>[「混沌の果て」　エクストラステージ]<col end>
+　
+「混沌の果て」のステージを再構成したものです","<col yellow>[""Ｔｈｅ Ｅｎｄ ｏｆ Ｃｈａｏｓ""
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ]<col end>
+　　　
+Ａ ｎｅｗ ｖｅｒｓｉｏｎ ｏｆ ｔｈｅ
+ｓｔａｇｅ ""Ｔｈｅ Ｅｎｄ ｏｆ Ｃｈａｏｓ""","<col yellow>[""O Fim do Caos"" Edição Extra]<col end>
+    Uma nova versão da fase ""O Fim do Caos""",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm21_00/cm21_00.cpr,slot@0x52c,,0xba2,,"<col yellow>[クリア条件]<col end>
+　
+トライデントサーペントの撃破","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　　　　　　　
+Ｅｌｉｍｉｎａｔｅ Ｔｒｉ-Ｓｅｒｐｅｎｔ","<col yellow>[Objetivo da
+Missão]<col end>
+          Elimine Tri-Serpent",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm21_00/cmtxt.cpr,slot@0x260,,0x735,,"混沌の果て
+エクストラステージ","Ｔｈｅ Ｅｎｄ ｏｆ Ｃｈａｏｓ
+Ｅｘｔｒａ Ｅｄｉｔｉｏｎ",Edição Extra O Fim do Caos,MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm32_00/cm32_00.cpr,slot@0x38c,,0x52f,,"<col yellow>[「翻る黒衣」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>[""Ｃｌａｄ ｉｎ Ｓｔｒｅａｍｉｎｇ Ｂｌａｃｋ""
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ]<col end>
+　　　
+Ｔｈｅ ｒｅｓｔｒｉｃｔｉｏｎｓ ｏｎ ａｌｌ ｇｒｅａｔ ｍａｇｉｃ
+ｓｐｅｌｌｓ ｈａｖｅ ｂｅｅｎ ｕｎｌｏｃｋｅｄ","<col yellow>[""Vestida de Negro"" Grandes magias
+liberadas]<col end>
+    Todas as restrições das grandes magias foram
+removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm32_00/cm32_00.cpr,slot@0x3ec,,0xb6c,,"<col yellow>[クリア条件]<col end>
+　
+都市へとつながる橋の結界開放","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　　
+Ｏｐｅｎ ｔｈｅ ｂａｒｒｉｅｒ ｏｎ ｔｈｅ
+ｂｒｉｄｇｅ ｔｏ ｔｈｅ ｃｉｔｙ","<col yellow>[Objetivo da Missão]<col end>
+    Remova a barreira na ponte para a cidade",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm32_00/cmtxt.cpr,slot@0x260,,0x726,,"翻る黒衣
+大魔法解除","Ｃｌａｄ ｉｎ Ｓｔｒｅａｍｉｎｇ Ｂｌａｃｋ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","Vestida de Negro Ótimos feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm33_00/cm33_00.cpr,slot@0x40c,,0x5ac,,"<col yellow>[「叫ぶ街」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>[""City of Screams""
+Great spells unlocked]<col end>
+　　　
+The restrictions on all great magic
+spells have been unlocked","<col yellow>[""Cidade dos Gritos"" Grandes magias
+liberadas]<col end>
+    Todas as restrições das grandes magias foram
+removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm33_00/cm33_00.cpr,slot@0x46c,,0xb53,,"<col yellow>[クリア条件]<col end>
+　
+都市最深部にあるマンホールへの到達","<col yellow>［Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ］<col end>
+　　　
+Ｒｅａｃｈ ｔｈｅ ｍａｎｈｏｌｅ ｄｅｅｐ ｉｎｓｉｄｅ
+ｔｈｅ ｃｉｔｙ","<col yellow>[Objetivo da Missão]<col end>
+    Chegue ao bueiro no interior da cidade",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm33_00/cmtxt.cpr,slot@0x260,,0x723,,"叫ぶ街
+大魔法解除","Ｃｉｔｙ ｏｆ Ｓｃｒｅａｍｓ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","Cidade dos Gritos Ótimos feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm34_00/cm34_00.cpr,slot@0x80c,,0x9ba,,"<col yellow>[「炎上１００００tf」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>[""10,000ｆｔ ｏｆ Ｆｌａｍｅｓ""
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ]<col end>
+　　　　　　　　　　　　
+Ｔｈｅ ｒｅｓｔｒｉｃｔｉｏｎｓ ｏｎ ａｌｌ ｇｒｅａｔ ｍａｇｉｃ
+ｓｐｅｌｌｓ ｈａｖｅ ｂｅｅｎ ｕｎｌｏｃｋｅｄ","<col yellow>[""3.000 metros em Chamas"" Grandes magias
+liberadas]<col end>
+             Todas as restrições das grandes
+magias foram removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm34_00/cm34_00.cpr,slot@0x86c,,0x1008,,"<col yellow>[クリア条件]<col end>
+　
+空港からの脱出","<col yellow>［Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ］<col end>
+　　　
+Ｅｓｃａｐｅ ｆｒｏｍ ｔｈｅ ａｉｒｐｏｒｔ","<col yellow>[Objetivo da
+Missão]<col end>
+    Fuja do aeroporto",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm34_00/cmtxt.cpr,slot@0x260,,0x731,,"炎上１００００tf
+大魔法解除","10,000 ｆｔ ｏｆ Ｆｌａｍｅｓ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","10.000 pés de Chamas Grandes feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm35_00/cm35_00.cpr,slot@0x6cc,,0x86f,,"<col yellow>[「暁の渓谷」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>［”Ｄａｗｎ ｉｎ ｔｈｅ Ｖａｌｌｅｙ”
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ］<col end>
+　　　
+Ｔｈｅ ｒｅｓｔｒｉｃｔｉｏｎｓ ｏｎ ａｌｌ ｇｒｅａｔ ｍａｇｉｃ
+ｓｐｅｌｌｓ ｈａｖｅ ｂｅｅｎ ｕｎｌｏｃｋｅｄ","<col yellow>[”Amanhecer no Vale” Grandes magias
+liberadas]<col end>
+    Todas as restrições das grandes magias foram
+removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm35_00/cm35_00.cpr,slot@0x72c,,0xebe,,"<col yellow>[クリア条件]<col end>
+　
+レジスタンス基地本部への到達","<col yellow>［Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ］<col end>
+　　　
+Ｒｅａｃｈ ｔｈｅ Ｒｅｓｉｓｔａｎｃｅ ｂａｓｅ","<col yellow>[Objetivo da
+Missão]<col end>
+    Chegue à base da
+Resistência",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm35_00/cmtxt.cpr,slot@0x260,,0x726,,"暁の渓谷
+大魔法解除","Ｄａｗｎ ｉｎ ｔｈｅ Ｖａｌｌｅｙ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","Amanhecer no Vale Ótimos feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm36_00/cm36_00.cpr,slot@0x50c,,0x6b2,,"<col yellow>[「繋がれた魂」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>［”Ｔｈｅ Ｂｏｕｎｄ Ｓｏｕｌ”
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ］<col end>
+　　　
+Ｔｈｅ ｒｅｓｔｒｉｃｔｉｏｎｓ ｏｎ ａｌｌ ｇｒｅａｔ ｍａｇｉｃ
+ｓｐｅｌｌｓ ｈａｖｅ ｂｅｅｎ ｕｎｌｏｃｋｅｄ","<col yellow>[”A Alma Acorrentada” Grandes magias
+liberadas]<col end>
+    Todas as restrições das grandes magias foram
+removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm36_00/cm36_00.cpr,slot@0x56c,,0xd01,,"<col yellow>[クリア条件]<col end>
+　
+儀式の森、最深部への到達","<col yellow>［Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ］<col end>
+　　　
+Ｒｅａｃｈ ｔｈｅ ｄｅｅｐｅｓｔ ｐａｒｔ ｏｆ ｔｈｅ ｆｏｒｅｓｔ
+ｗｈｅｒｅ ｔｈｅ ｒｉｔｕａｌ ｔｏｏｋ ｐｌａｃｅ","<col yellow>[Objetivo da Missão]<col end>
+    Chegue ao fundo da floresta onde ocorreu o
+ritual",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm36_00/cmtxt.cpr,slot@0x260,,0x729,,"繋がれた魂
+大魔法解除","Ｔｈｅ Ｂｏｕｎｄ Ｓｏｕｌ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","A Alma Acorrentada Ótimos feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm37_00/cm37_00.cpr,slot@0x48c,,0x632,,"<col yellow>[「混沌の果て」　大魔法解除]<col end>
+　
+すべての大魔法の制約が解除されています","<col yellow>［”Ｔｈｅ Ｅｎｄ ｏｆ Ｃｈａｏｓ”
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ］<col end>
+　　　
+Ｔｈｅ ｒｅｓｔｒｉｃｔｉｏｎｓ ｏｎ ａｌｌ ｇｒｅａｔ ｍａｇｉｃ
+ｓｐｅｌｌｓ ｈａｖｅ ｂｅｅｎ ｕｎｌｏｃｋｅｄ","<col yellow>[”O Fim do Caos” Grandes magias
+liberadas]<col end>
+    Todas as restrições das grandes magias foram
+removidas",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm37_00/cm37_00.cpr,slot@0x4ec,,0xc68,,"<col yellow>[クリア条件]<col end>
+　
+トライデントサーペントの撃破","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+
+Ｅｌｉｍｉｎａｔｅ Ｔｒｉ-Ｓｅｒｐｅｎｔ","<col yellow>[Objetivo da
+Missão]<col end>
+ Elimine Tri-Serpent",MTL PT-BR aplicado; aguarda teste visual
+data/concept/cm37_00/cmtxt.cpr,slot@0x260,,0x729,,"混沌の果て
+大魔法解除","Ｔｈｅ Ｅｎｄ ｏｆ Ｃｈａｏｓ
+Ｇｒｅａｔ ｓｐｅｌｌｓ ｕｎｌｏｃｋｅｄ","O Fim do Caos Ótimos feitiços
+desbloqueados",MTL PT-BR aplicado; aguarda teste visual
+data/data/stable/script/cm01_00.cpr,slot@0x2e0,,0x51f,,"<col yellow>[ワンショットキル]<col end>
+　
+敵の攻撃を一撃も受けることなく、目的の場所へ向かえ！","<col yellow>[Ｏｎｅ Ｓｈｏｔ Ｋｉｌｌ]<col end>
+　　
+Ｍａｋｅ ｉｔ ｔｏ ｔｈｅ ｇｏａｌ ａｒｅａ ｗｉｔｈｏｕｔ
+ｔａｋｉｎｇ ａ ｓｉｎｇｌｅ ｈｉｔ ｆｒｏｍ ｔｈｅ ｅｎｅｍｙ!","<col yellow>[Morte com um Tiro]<col end>
+Chegue ao destino sem receber nenhum golpe
+inimigo!",MTL PT-BR aplicado; aguarda teste visual
+data/data/stable/script/cm01_00.cpr,slot@0x340,,0xac5,,"<col yellow>[クリア条件]<col end>
+　
+ゴールターゲットへの到達","<col yellow>[Ｍｉｓｓｉｏｎ Ｏｂｊｅｃｔｉｖｅ]<col end>
+　　
+Ｒｅａｃｈ ｔｈｅ ｇｏａｌ ａｒｅａ","<col yellow>[Objetivo da
+Missão]<col end>
+   Chegue à área de
+destino",MTL PT-BR aplicado; aguarda teste visual
+data/data/stable/script/cm01_00.cpr,slot@0x3a0,,0xe63,,"<col #ffca0000>以下の魔法は使用できません<col end>
+　
+<col blue>Will Power<col end>
+<col blue>Tornado<col end>
+<col blue>Thunder<col end>
+<col blue>Meteo<col end>","<col #ffca0000>Ｔｈｅ ｆｏｌｌｏｗｉｎｇ ｓｐｅｌｌｓ ｃａｎｎｏｔ ｂｅ ｕｓｅｄ：<col end>
+　　
+<col blue>Ｗｉｌｌ Ｐｏｗｅｒ<col end>
+<col blue>Ｔｏｒｎａｄｏ<col end>
+<col blue>Ｌｉｇｈｔｎｉｎｇ<col end>
+<col blue>Ｍｅｔｅｏｒ<col end>","<col #ffca0000>As seguintes magias não podem
+ser usadas:<col end>
+   <col blue>Força de Vontade<col end>
+<col blue>Tornado<col end>
+<col blue>Relâmpago<col end>
+<col blue>Meteororo<col end>",MTL PT-BR aplicado; aguarda teste visual

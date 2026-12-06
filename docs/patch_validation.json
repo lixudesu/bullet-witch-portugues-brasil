@@ -1,0 +1,749 @@
+{
+  "files": [
+    {
+      "file": "data/text/arg.bin",
+      "original_bytes": 16578,
+      "patched_bytes": 16761,
+      "original_sha256": "89a1c79d831dd82718d2555e4f2b7bf3411ed7b5668225c975191911400c1c96",
+      "patched_sha256": "312babe4e1823ed8b1573afdd9788229176a28811cd75948d32bc3475b40fdc9",
+      "replacements": 14
+    },
+    {
+      "file": "data/text/BW0_0100.bin",
+      "original_bytes": 6955,
+      "patched_bytes": 6955,
+      "original_sha256": "6536843bc4d6608d239cd2bfe05a5a8466cb40aa3e0f5c9733177ce4a5bba3fd",
+      "patched_sha256": "0cd8b2f5a4e06041dcd34112128b030286e359193383b68676bc640bcd56f001",
+      "replacements": 6
+    },
+    {
+      "file": "data/text/BW1_0100.bin",
+      "original_bytes": 8107,
+      "patched_bytes": 8107,
+      "original_sha256": "8830f287723cbec150f11d33f3727995f1d112b70691220fdcd031f7c96c8486",
+      "patched_sha256": "d30d779f8ae511a75a077964f696312253439d2a1d9202560ca63bf2ae2e5de6",
+      "replacements": 32
+    },
+    {
+      "file": "data/text/BW1_0400.bin",
+      "original_bytes": 901,
+      "patched_bytes": 901,
+      "original_sha256": "19aff33e111e3df95568fdd59475bf76485882cfe986f25c8a7b23c79d26515d",
+      "patched_sha256": "278338f9a6293a1f9eb89516b46f13f5dac7609a2e986a2a2b908764f8ef1894",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/BW2_0200.bin",
+      "original_bytes": 11265,
+      "patched_bytes": 11265,
+      "original_sha256": "8e4962093b72f7f9753253230cbba80996fd57dac69dc5f98df1687c25cc3873",
+      "patched_sha256": "64569e4ce5c130f941fb0a097b6d1b81e388e6b36e517d282d4d6cc04fe828d5",
+      "replacements": 28
+    },
+    {
+      "file": "data/text/BW2_0300.bin",
+      "original_bytes": 2258,
+      "patched_bytes": 2258,
+      "original_sha256": "5af41ca0789d231665b8b428f83c83b422724df2508995493964100e8f6c0533",
+      "patched_sha256": "1c81fcd9ce2dd81d26141b786f2fcc19d05b671612f1f187c2f8ee4fc63bdff4",
+      "replacements": 8
+    },
+    {
+      "file": "data/text/BW3_0450.bin",
+      "original_bytes": 35145,
+      "patched_bytes": 35145,
+      "original_sha256": "85535c574e0164bfec4c85166a6d85d8fd62762f73d162316b05e774bffb72b6",
+      "patched_sha256": "d92fe0dfe81765b8e7fb78ec78798e03ff69a4e42f3b89abd1393e2be707d298",
+      "replacements": 87
+    },
+    {
+      "file": "data/text/BW3_0800.bin",
+      "original_bytes": 16475,
+      "patched_bytes": 16475,
+      "original_sha256": "3109f8e07fbb9c1d72236d11e71a62fa92b20cd9408a5c128254d156c6d2a668",
+      "patched_sha256": "0667e2c421da7c3d5228313b8538f07ed5130fe37c9992160f5fcd5d575bba57",
+      "replacements": 49
+    },
+    {
+      "file": "data/text/BW3_0900.bin",
+      "original_bytes": 5432,
+      "patched_bytes": 5432,
+      "original_sha256": "51d30f50b02a470afe787e71100fe9cc76818ca464815f714125d4441efaca4a",
+      "patched_sha256": "3f5460e1e8106ada051855c8562b213c047ea60b4790a1bee755280cb95fc7f7",
+      "replacements": 16
+    },
+    {
+      "file": "data/text/BW4_0110.bin",
+      "original_bytes": 3641,
+      "patched_bytes": 3641,
+      "original_sha256": "6e976dc3bcd70a4a2094c4d687ead60cf7163f50d1ced109a3e0066a81f6516d",
+      "patched_sha256": "d246914c0237fddbe0bfca27d6b474736eb1bc5be00c3a346f34047f0ab82c0e",
+      "replacements": 6
+    },
+    {
+      "file": "data/text/BW4_0300.bin",
+      "original_bytes": 11719,
+      "patched_bytes": 11719,
+      "original_sha256": "8324919e16b1ac0e5bd49bb7be5053ecb5c92439de7bfa8f2575504a34b38c13",
+      "patched_sha256": "aaa0b4512b68166253dbff8b41f161fdf63bf4aa466bd330f2a4b8f8fbb446a2",
+      "replacements": 28
+    },
+    {
+      "file": "data/text/BW5_0100.bin",
+      "original_bytes": 3329,
+      "patched_bytes": 3329,
+      "original_sha256": "3dc18c546d3b26fed78a03929ec8ce2d4a6e2e051e7b68e989999d030f761f6a",
+      "patched_sha256": "0c5b497abd7581137aa7b03898ce5d989f10fbaa31953e45143b08b0b5ec3a5f",
+      "replacements": 6
+    },
+    {
+      "file": "data/text/BW5_0200.bin",
+      "original_bytes": 6277,
+      "patched_bytes": 6277,
+      "original_sha256": "50d1742d672bfa1d037ba6efe5ceb0f4a2ffb1edd324f8143b823fe01936127c",
+      "patched_sha256": "82a66b434c6a1f1fa910280525842ae3d66e2c04a871591aeab5118e4b61b67a",
+      "replacements": 18
+    },
+    {
+      "file": "data/text/BW5_0250.bin",
+      "original_bytes": 1097,
+      "patched_bytes": 1097,
+      "original_sha256": "44f48bc5088822d948f9eba2e7801b5d5715409aab234165ec2ec60cfb1f5dc2",
+      "patched_sha256": "52b18e3660c4387e9b2227f5714906ccbac495e549ed130bdce52993e85d5f8f",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/BW5_0350.bin",
+      "original_bytes": 32715,
+      "patched_bytes": 32724,
+      "original_sha256": "00e7acba5a772f811c0818152d8c9279ff007ba4334affd90ef883004719a889",
+      "patched_sha256": "a1050af8f8639aa7f343035a4d62fa8b693edb88eb1f0c00f3f7947194fc1814",
+      "replacements": 79
+    },
+    {
+      "file": "data/text/BW6_0100.bin",
+      "original_bytes": 16491,
+      "patched_bytes": 16491,
+      "original_sha256": "79d505816786bc1c4801d046ffa4ab81e9948e325fdd3454360ccd5810d43791",
+      "patched_sha256": "b7043999e2d858817d586e06b553c1481b4428ea0800b7388718b743ce7b936a",
+      "replacements": 40
+    },
+    {
+      "file": "data/text/BW6_0200.bin",
+      "original_bytes": 5161,
+      "patched_bytes": 5161,
+      "original_sha256": "b0ba2ae64a6b05d3f554ea27a6240aff8d026ba54734d75798f039e4d248284d",
+      "patched_sha256": "25574b112e451481e18c102bb5ad9abaa993771761501cb7157bca86d792724b",
+      "replacements": 14
+    },
+    {
+      "file": "data/text/BW6_0300.bin",
+      "original_bytes": 4079,
+      "patched_bytes": 4079,
+      "original_sha256": "bc62be09ab734df036b54fbe5a3cec1dc4c39657bff053a4d140c538aeabfa96",
+      "patched_sha256": "71aeedb611a22b425a27ae9031861f31b564da5696bbb348e32441f13aa34785",
+      "replacements": 12
+    },
+    {
+      "file": "data/text/BW6_0500.bin",
+      "original_bytes": 632,
+      "patched_bytes": 632,
+      "original_sha256": "64de75ecb43eb819a9b4e2b1e64b2d21fd5ba4052cf9b68ca2de5500090e17d8",
+      "patched_sha256": "a229fb3c74cdee81ef51ecb2d901f25ceab053a6a29ca3fbc6ffc73ce0a8f488",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/BW6_0600.bin",
+      "original_bytes": 31021,
+      "patched_bytes": 31021,
+      "original_sha256": "fe7756c88694752fcf5f94551c4337e45adc67a65dc21821267d272411b0d71c",
+      "patched_sha256": "57978512247b218d33f0fe670a4931c48d94ea6879973742f003b2474ff25cbc",
+      "replacements": 62
+    },
+    {
+      "file": "data/text/cmtxt00.bin",
+      "original_bytes": 2120,
+      "patched_bytes": 2150,
+      "original_sha256": "c90b835632ec5c6679b28394e6abfccd8fcb505f8589ff58732adb67cb30fdc7",
+      "patched_sha256": "14cb267c5ca60885f87837c47c5ab6e45ed9599ce2c474228a29b0fa53c421fd",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt01.bin",
+      "original_bytes": 1999,
+      "patched_bytes": 2017,
+      "original_sha256": "997dc792df30d159d185e9167740b64d2208875e4fb4f180b463fbc668ca494f",
+      "patched_sha256": "a4eb6e3e093af2857863fee7a5efd880376947515f013e0773a595547885a7b5",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt02.bin",
+      "original_bytes": 2024,
+      "patched_bytes": 2042,
+      "original_sha256": "42e0eb9eb214daa08f4cb2e794310e1e8e93f644456c8b7c3968b0b79bd4e6d5",
+      "patched_sha256": "0b7599e2c02be936f410311dabe896425cbeacfe22ae4dfa8905462e9b0e7a62",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt03.bin",
+      "original_bytes": 1858,
+      "patched_bytes": 1858,
+      "original_sha256": "ddd979118a712c0cb55e40e7e1ceac1e3f95de08034f4b00fb006c70ce928cc2",
+      "patched_sha256": "329319a11ba9b73b019ea760458756e576e695562ce3c9c0444705f52a418568",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt04.bin",
+      "original_bytes": 2054,
+      "patched_bytes": 2054,
+      "original_sha256": "99d589237d1ce108c9a6c229b40412fdd3557604bc83fafe7e3603bfaef13ce3",
+      "patched_sha256": "d559843be5539c02c206c0ce0a816d8e41788a568218073f109a3dd8dcc8ab46",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt05.bin",
+      "original_bytes": 1890,
+      "patched_bytes": 1890,
+      "original_sha256": "bc4f9f1ca6db6f7492e3b1ed4cc9b2c537602c7c5144249ea93db05676a1eb2e",
+      "patched_sha256": "12b1a078ab159abfc8f9991537f07e86bd12f252e6c6dcabd6ebd31ab938e7de",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt16.bin",
+      "original_bytes": 2376,
+      "patched_bytes": 2376,
+      "original_sha256": "35a2ab73d93771439d8d5fcdcbb1d3e9e2c6e3b2241f60ad737df698ac84dc1f",
+      "patched_sha256": "6bbd1c78bc758095ba6dd7aa90e159f19191ad641f57928867cd0fc5f58ce2bd",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt17.bin",
+      "original_bytes": 2348,
+      "patched_bytes": 2381,
+      "original_sha256": "ab32faa850bdf6c0dfd75e9cec05da037216e92587595a565ede3773a92f9f5d",
+      "patched_sha256": "547eaca377cd10735dac4e84e7f7bec36ffc395f57e8b3cac02149fe20a4567e",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt18.bin",
+      "original_bytes": 2312,
+      "patched_bytes": 2352,
+      "original_sha256": "a052899412db623114edf1ad414aed9819eb0403ae6aba201d82596f3cb509c9",
+      "patched_sha256": "1f18bd19fb09c0605466f56f8812cdc673b322136d3d0d9cef491f16d1645dd0",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt19.bin",
+      "original_bytes": 2332,
+      "patched_bytes": 2332,
+      "original_sha256": "364fbae7bfb983e3e40624e3b0ff2f5222a6695c4eae8587c79b7e4dee8143b6",
+      "patched_sha256": "2d67aa05a6bf4f3a242cb2d7cd616845ce22c7bcad18558b8d7202ba2100843f",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt20.bin",
+      "original_bytes": 2312,
+      "patched_bytes": 2346,
+      "original_sha256": "0fa334cec82428d4fbf0511a185e3a0af70e45fc097921aa2eff7dbea83d9483",
+      "patched_sha256": "3d6026fd19f172aad774532aa5f313dfe72f6c82423ee007693b2b5ad1994820",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt21.bin",
+      "original_bytes": 2322,
+      "patched_bytes": 2322,
+      "original_sha256": "b20293a9f69d3363a044741f6a9653a498e1f4c26a0a8269ad60a55b07159bc9",
+      "patched_sha256": "196d1d4e089bc3ce119944aa4bcf7b8cb072d822e7e457e0f3b96d72ee5c10a1",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt32.bin",
+      "original_bytes": 2362,
+      "patched_bytes": 2411,
+      "original_sha256": "adb5db9f779d98905ef0096389802d48a1fc4c5c63cbd78ecf59895254568163",
+      "patched_sha256": "4a728e348bf156215d9c8c9603e4d977df6c25f75662fca52b22b7a4f50c9587",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt33.bin",
+      "original_bytes": 2348,
+      "patched_bytes": 2398,
+      "original_sha256": "4276d04a53ee6e8951100d222198905eb1a03a977bae900635dc8d94e4d62982",
+      "patched_sha256": "4a733b3086b7aba11a220d46e44997b9080741146a724c91f84e3c330e6171ec",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt34.bin",
+      "original_bytes": 2326,
+      "patched_bytes": 2380,
+      "original_sha256": "71b13534b4496768abc60f84936bca759e7aa23a71cebe614d29b546e3218e73",
+      "patched_sha256": "2a1b6c45ccc830ed80297067a6b917f42c89f1ee44976f16cb2ba6d009e5dd9f",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt35.bin",
+      "original_bytes": 2334,
+      "patched_bytes": 2384,
+      "original_sha256": "93f0656799cf43cca1961455628ea1f8b8a1bd694abba406f77ab236542b70cd",
+      "patched_sha256": "17ad7a8b5d509a39b5a734f0927d491834d0eb13d8b5cb9c83612cf8a107890f",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt36.bin",
+      "original_bytes": 2314,
+      "patched_bytes": 2365,
+      "original_sha256": "5ea6bf385037df4928177272a746f5fc026a4326cba22ba9cbdbf7d4d2e55117",
+      "patched_sha256": "089bd589a429a3bff7e5eba24af4410a0d9c23696d0e90931669472995245c53",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/cmtxt37.bin",
+      "original_bytes": 2322,
+      "patched_bytes": 2368,
+      "original_sha256": "1f4ed6f0ef9e299f3d8a0fd215d38e08a8b7f8303e6396651799b7b6de903b95",
+      "patched_sha256": "655b9b212c5d071864010f71d9cef7f42b91cffae429eec40235c8135c7469a0",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/costxt01.bin",
+      "original_bytes": 2011,
+      "patched_bytes": 2011,
+      "original_sha256": "c0b169ac4e426e36063d3351565ae38e73b16304275f718d76a8fdb3d2c7c993",
+      "patched_sha256": "bf64309d20382fa359b330510dcd923a71f6322faa9457614594a110a12a0608",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/costxt02.bin",
+      "original_bytes": 2009,
+      "patched_bytes": 2009,
+      "original_sha256": "6c7029714fbfa06d6955975df9ef9478ff866c26cf82e83a2d73b0a521486bab",
+      "patched_sha256": "09b888542ea0da3d29d9dc5de6f2fd653dfc1f8947d418481db8eb0d0350fc7e",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/costxt03.bin",
+      "original_bytes": 2059,
+      "patched_bytes": 2059,
+      "original_sha256": "e3c942824a0b4052deeffe7cd5667592fabb37c49dbb5e07d15eecf256646a2f",
+      "patched_sha256": "d6c9b4ccf20eabb9cf48ed009943c628c934ee82527f8ce50eb7eb242ef764ad",
+      "replacements": 3
+    },
+    {
+      "file": "data/text/costxt04.bin",
+      "original_bytes": 2009,
+      "patched_bytes": 2009,
+      "original_sha256": "21b5f11db705e8f36296699802aa7b020a72efb85cd53a83499266950a3d5388",
+      "patched_sha256": "c1fca3895a1dd919e0703d5b4564ebc587301a4c33835ba2c34e11baf3c03196",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/costxt05.bin",
+      "original_bytes": 2009,
+      "patched_bytes": 2009,
+      "original_sha256": "22d0efb5b26c05fd5660de327182460d387d884224539be55cee741b43caf96d",
+      "patched_sha256": "127a3617747dacdaf178ab47db68b0d15f8ae2fc4b7069c4132aa625b28512e2",
+      "replacements": 2
+    },
+    {
+      "file": "data/text/hlp.bin",
+      "original_bytes": 186215,
+      "patched_bytes": 193099,
+      "original_sha256": "b8121b0f5113ae38437b9af425c929b4282310b571bac2dc4f1ce9dcf59af301",
+      "patched_sha256": "6d5c77ac9d5e39780d52c6e94666a49264572fe98e55fe49aa28eae91503f358",
+      "replacements": 160
+    },
+    {
+      "file": "data/text/hlp2.bin",
+      "original_bytes": 237749,
+      "patched_bytes": 246802,
+      "original_sha256": "1f020680baa3782fc155555a2896c5cb479d9daad206a6f112c875178b501819",
+      "patched_sha256": "7a4600bee91e662b435e4920a8cc8b3520ea680aa6dca47d2570519d929a5da5",
+      "replacements": 126
+    },
+    {
+      "file": "data/text/lsn.bin",
+      "original_bytes": 122387,
+      "patched_bytes": 129306,
+      "original_sha256": "c8e9d31fae4f06185e1d1569caca3435b3602d302dea889c1d589cdd8b456e1d",
+      "patched_sha256": "19b4c64c50f43df65b7567ae5cdecef047218e1f3c6784577996dabee87d757b",
+      "replacements": 36
+    },
+    {
+      "file": "data/text/nwp.bin",
+      "original_bytes": 37192,
+      "patched_bytes": 38163,
+      "original_sha256": "0a531a4bf08aa978ee1f3d7104940925c91fa372b56822744d0fc261112d646a",
+      "patched_sha256": "14aa9394d62918b63448f0cc2dd7590a20f05762f241d06811c8d3b4b9a9bd96",
+      "replacements": 28
+    },
+    {
+      "file": "data/text/onm.bin",
+      "original_bytes": 58883,
+      "patched_bytes": 60686,
+      "original_sha256": "2c11f09259108eedc63bdacf86bae1441b076291d5f29e58836d17a9138ce7e1",
+      "patched_sha256": "a9f2a5e29b0724ee4c3920a08b8ada6b28ce2c12787f3b7a1a22bf515ecd3a35",
+      "replacements": 162
+    },
+    {
+      "file": "data/text/pup.bin",
+      "original_bytes": 49337,
+      "patched_bytes": 51341,
+      "original_sha256": "0e6b5880109280e9c69582d91dd601c3ed3553c4992cdad0f913c6e33cf543d2",
+      "patched_sha256": "0ba935f4fce041f6b66fa25a31c2a07c922ff928462aa25a659fcc2b7dd2507b",
+      "replacements": 77
+    },
+    {
+      "file": "data/text/res.bin",
+      "original_bytes": 10001,
+      "patched_bytes": 10131,
+      "original_sha256": "c3999a92e3f629a52a3bb52c04dbe2af2c5f8bc316fa52af77e3c4566185b52b",
+      "patched_sha256": "e3c6866009219a86887a203221011be54b55104251c5a71e1d4733bd718efab3",
+      "replacements": 14
+    },
+    {
+      "file": "data/text/rtevent.bin",
+      "original_bytes": 251443,
+      "patched_bytes": 251443,
+      "original_sha256": "2528f1fb037b1159c63d7fb9053c2cfd491e0bb5cdcfb6e25e3d942253ad76d8",
+      "patched_sha256": "c62e5d50a941a27b78d990882e84a04af834dd41ad7d72d21f4add6f32516cd6",
+      "replacements": 338
+    },
+    {
+      "file": "data/text/sts.bin",
+      "original_bytes": 55896,
+      "patched_bytes": 57411,
+      "original_sha256": "89567a9a735bc4d8f73f1ae67a8c01cee60fab0dca47f090b9e0f6c8f1005358",
+      "patched_sha256": "78fcaa2d0ed75c63f3ab3df5c196933100949c27bbd1a971d0df5c64bae12e4b",
+      "replacements": 75
+    },
+    {
+      "file": "data/text/sys.bin",
+      "original_bytes": 452455,
+      "patched_bytes": 452476,
+      "original_sha256": "f129256b744a1099ef348ae01e820140e4a8042ae33b7489c3dcfe666aecee70",
+      "patched_sha256": "ec5cec6ba2d8c09a47d1af372ef461c4f2f3a4e46024303a57df099a494116ca",
+      "replacements": 493
+    },
+    {
+      "file": "data/menu/9950",
+      "original_bytes": 71776,
+      "patched_bytes": 79896,
+      "original_sha256": "356596a8e69a4b179a8f924e3c0139355c4f41230f590fde6efb6c93e84bc8c2",
+      "patched_sha256": "dc9cb7dc9c1e41534530b8b336dc522234d2344c464308d5e5b4a0a1751da242",
+      "replacements": 66
+    },
+    {
+      "file": "data/menu/9951",
+      "original_bytes": 41876,
+      "patched_bytes": 48832,
+      "original_sha256": "b11da1a255e81c9757731755a90aea534ba78e4aa04d7846b41d475ff14c8d06",
+      "patched_sha256": "9f8c27e0e32b39b33bb8793b695bbbdd500a048cb520ad5b9a16eb4e279479c1",
+      "replacements": 17
+    },
+    {
+      "file": "data/menu/9952",
+      "original_bytes": 26236,
+      "patched_bytes": 28724,
+      "original_sha256": "552eee1a368cab0caf96bf248481034f65933cbb39717487508aa667312067f5",
+      "patched_sha256": "9ae18fe792cf5808da41eb47f66d59db6f035e406879db0b54541eaf2e995ed4",
+      "replacements": 130
+    },
+    {
+      "file": "data/concept/cm00_00/cm00_00.cpr",
+      "original_bytes": 188608,
+      "patched_bytes": 188608,
+      "original_sha256": "1c5f051a9db5a214e94bccc286e84b3daeebffe88a898a05d1ee6b3c08c82421",
+      "patched_sha256": "cb59cf87079a35ec61dc3da95b99380e390b52236234eed8a56ea3c3b92231bf",
+      "replacements": 79
+    },
+    {
+      "file": "data/concept/cm00_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "1a5fe99b1a5b51764d07204735fcf01e75292e8fdf5ba89c102ac732ad2482c6",
+      "patched_sha256": "02910cbf08a503b227950a4e5f3f5599896c2dd28fef7c7da2562d0a906fbec2",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm01_00/cm01_00.cpr",
+      "original_bytes": 71872,
+      "patched_bytes": 71872,
+      "original_sha256": "e962f4842d9564253b011fb4850c112b8ec7961f91fc6f3aa319e91257fbcb34",
+      "patched_sha256": "8691ba1bf11dba9505cd2f21740d278e1f1c055bfb1e86dfd89a15819902dc8e",
+      "replacements": 3
+    },
+    {
+      "file": "data/concept/cm01_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "c320ed31ba2d2a7c56fc9932789b425d15da5faf62faedf466b64c866e56562e",
+      "patched_sha256": "d38cfaefdfde6c4f0a2614244000afbd85cd7b96c22f03f4e8ae5bb35e66e30f",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm02_00/cm02_00.cpr",
+      "original_bytes": 229568,
+      "patched_bytes": 229568,
+      "original_sha256": "c41d6f0266f60f2092575abb862d95df5985529bcc0000630fedb3c65db276c5",
+      "patched_sha256": "19dfd6da58b1fde38474ddf5f58395d730547af2ecb27605e42974dcf6a491a0",
+      "replacements": 3
+    },
+    {
+      "file": "data/concept/cm02_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "d24df2c3dcae6b614802108aa4402fe00217b2f737c3901b8126e213884d5a78",
+      "patched_sha256": "b5dae04e6d81706a442043dcdc9fc0592d776bd1f73f34dd1ac364b5aa7dc32f",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm03_00/cm03_00.cpr",
+      "original_bytes": 295104,
+      "patched_bytes": 295104,
+      "original_sha256": "8c9e2f0de7f2e0ee05f95bcf752e139713bae1580956517c583a5fbcad096bf3",
+      "patched_sha256": "a1c419da0f0bfd6d1fc1c1e5d8bd46b79b8a439460c3d1789a47fb2ebb6b6460",
+      "replacements": 63
+    },
+    {
+      "file": "data/concept/cm03_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "f9a6c280aa0b59b774f6d8c9097239ea2c3d51b3304ee92277fe4668d3b1fd36",
+      "patched_sha256": "4cbd1a73c2cea5b1b5a78f3cfee0e98cb565f12e599b1a3ec44c45e113f03764",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm04_00/cm04_00.cpr",
+      "original_bytes": 254144,
+      "patched_bytes": 254144,
+      "original_sha256": "d100493cc74aa834e07e5565a18e5bc21b81fef3871d1db5af2ea1e055fc101f",
+      "patched_sha256": "170cb3936cbe119f03381836ad51eab5de4ccf714be35e2abda73da085a8f5e0",
+      "replacements": 3
+    },
+    {
+      "file": "data/concept/cm04_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "076ab4f30ef0563415067b2c5a4287a1b96aaf4e0de5efdf0b9ce05aeef81e9c",
+      "patched_sha256": "b186c7af994726b69fbf960e7046d85ee95769372f3f7144ea1926554a10a469",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm05_00/cm05_00.cpr",
+      "original_bytes": 262336,
+      "patched_bytes": 262336,
+      "original_sha256": "169b735c0273e72ca405d5dcfca416b3a1e5b5c69d6dce929c8f2ad4439a5be6",
+      "patched_sha256": "d1c025be6046bfad264dda5b760c63d782d66fae20a09cce337c0f919466694f",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm05_00/cmtxt.cpr",
+      "original_bytes": 2256,
+      "patched_bytes": 2256,
+      "original_sha256": "d4ba05defd4538df138a3948e27d1710d164abd67338ad6e0afb0ca74c15887f",
+      "patched_sha256": "a2ad268e86ac5332f3d165ebee1c528a9b748aef8055223f6a80efc99a28dc76",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm16_00/cm16_00.cpr",
+      "original_bytes": 231616,
+      "patched_bytes": 231616,
+      "original_sha256": "f6c47722984870244aa24cad754c8243804ebea1b5f9b5ad486e28285b82b3cb",
+      "patched_sha256": "6eab846ce0a505f2a1ba8236e39c81218ef187f3186dd0f95a5502280255df5c",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm16_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "97fa80aa6c3a73dc1719f0fdceeeaf8bf135146ee0d88d98115a94ed78e1d56e",
+      "patched_sha256": "9af9c67ff075280b8ffa19494ce2daeb7cc47294275ca978f4049a42a3848f58",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm17_00/cm17_00.cpr",
+      "original_bytes": 370880,
+      "patched_bytes": 370880,
+      "original_sha256": "944625a2fb4ac8178efda34a28c2fe9fe15949301ba2d91280ba374667716ed7",
+      "patched_sha256": "800ac03fcbb92b25a8ec98a83b3c52734f99406f60425f60ed05814e0081dfff",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm17_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "15c87ff5d42c4f9f69d60be672bd7dd3b36fb8fd3631a9f895d0bc016f97fa9a",
+      "patched_sha256": "c315ba8a02dbc1d5d4380df0fb0aff5f6b7a0f3c40c060dc42fe195ce3407356",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm18_00/cm18_00.cpr",
+      "original_bytes": 241856,
+      "patched_bytes": 241856,
+      "original_sha256": "902beb52c4328a434e4624e1eed1eff962d629c97b529032f786788ee8aaf9da",
+      "patched_sha256": "562f13b817f6355af780fe9afdd70103460e67515ee056bb1431b18f78b11517",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm18_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "4f1036ff4c1775f389600d814228282c2ea52c9b917100191fbee5322852812e",
+      "patched_sha256": "969fcdea6ca9a5cfe61b4ac161d52dd895346f5615fb53aff8d8bdf61ebf4142",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm19_00/cm19_00.cpr",
+      "original_bytes": 340160,
+      "patched_bytes": 340160,
+      "original_sha256": "b4314a701eaceaf288078186ddc329b157bfea5b9a76cdc0a699d40e6971d145",
+      "patched_sha256": "d98dfea379269e0cf410a72b614893a7b5ff4e773d6f4a423de64ee2a53f6988",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm19_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "f3c11eb747e0a13cd3a8007c0389c69d09014650b5f4b33c032ae96276d4ef47",
+      "patched_sha256": "3aa84ad753748ba70ad7f90cfb46c882ff3d0301fb9725a7d5e47157ba6336b5",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm20_00/cm20_00.cpr",
+      "original_bytes": 243904,
+      "patched_bytes": 243904,
+      "original_sha256": "92d2a6f50621fc7d0faa6d4811ad106db120caa519fddfaaa72f61610e766c32",
+      "patched_sha256": "5ef9da43dffe1a1e5fcf1a167eca5f12ea4236da8a80d29c43edbc1ccf8d5d6d",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm20_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "c670b27a51e52d4711a50328c3450e5b61f676cf3880d03cdbb78a3ddff7ef8e",
+      "patched_sha256": "39dd535512b18e55f27e18e61d996b2a392d29218bbcca679f99347df0d16953",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm21_00/cm21_00.cpr",
+      "original_bytes": 362688,
+      "patched_bytes": 362688,
+      "original_sha256": "021ff3dea9a9780d88a1f624dd2f875be3c687e679c2376bea0b47e0b0fbae44",
+      "patched_sha256": "c176bdafe76737fb23047425e71da9886f1e6a0d64b5d42360896c510a486b05",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm21_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "bd5b8faa699b8936654de0332629618720c91782c492ff58f308bdbfd34d2d1b",
+      "patched_sha256": "7838fa291cf96b2d099aff2189b11746455fe80f44f256edd2f93081eb5506b5",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm32_00/cm32_00.cpr",
+      "original_bytes": 215232,
+      "patched_bytes": 215232,
+      "original_sha256": "5dc4448d8ecf20a2af93fd7e1807025082ce4d44f5231ecd494c645657898835",
+      "patched_sha256": "940bc7274b866b67765b8f4d4896705744c85574cda20862690715e7aa63169d",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm32_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "0dcd2e902056b8d7fa8a88fe3249f5f33bbc5bbde4983cc5dcdf99a67a3063db",
+      "patched_sha256": "71a2f3a80213c94078339fb46ddb1d54166d07b7fc57868173d883bd421d8aa3",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm33_00/cm33_00.cpr",
+      "original_bytes": 344256,
+      "patched_bytes": 344256,
+      "original_sha256": "e65df1499f43e27f9d3bd51be7cc91b575544718332ad9eabd38e9a0eef30261",
+      "patched_sha256": "029ab4389b011d61c6c193554da1d4478031d7e7fd872e82d66c798ed26de585",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm33_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "519c3d5a2bec9535a82dda8f28c9797b074737921e07332d0726cb319ea96bc7",
+      "patched_sha256": "b32268d84eee64438fbc49da57e44a7d4d64bb1b0430f2a42a595cfc8c48cc41",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm34_00/cm34_00.cpr",
+      "original_bytes": 256192,
+      "patched_bytes": 256192,
+      "original_sha256": "ce1c037270eddd1b2a87e93dcad83d4657d9935321fb755a16251c713560ffa6",
+      "patched_sha256": "cc6af32b72948c32512feb751fb9145034f2c56cc4d66994674eda96ddad8119",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm34_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "547675a5a1be6ce2e0102c3a2de319dfede8c3d29ee54768580d74bb803c694c",
+      "patched_sha256": "815b7b4983d236e604103e953c1914035af567045af7c6975564766d0febc2d0",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm35_00/cm35_00.cpr",
+      "original_bytes": 299200,
+      "patched_bytes": 299200,
+      "original_sha256": "df462939c85fadbaa298de126e989428dad678ebbe096214f20b412e946995cd",
+      "patched_sha256": "37250e1cad5fc5e24f58931ff5d91c620c351ba1e13227d52f528dfddcee9c7a",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm35_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "532de692a196f20338b6b9b82f9fc176e0919773334b2501f2a4c3943f9031c3",
+      "patched_sha256": "a53feec3625e077f11691ae3d67d1e19a08f02fc47e16900f6a2c772600d27cc",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm36_00/cm36_00.cpr",
+      "original_bytes": 229568,
+      "patched_bytes": 229568,
+      "original_sha256": "a06b0a3b6ee3f34d322819216f683da37bbaa57cf668c97650534ae385fba2f2",
+      "patched_sha256": "e47db4238640807fa23cfa2e34ec1eb90a2110726671b4b86a7395d162fef495",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm36_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "45310303a0d2ca6767f1182ca488a78d061c14e482849287cb3a6a9689089657",
+      "patched_sha256": "090d9ee825f34800a44db2a10292f290038fd126176abc05f1a5ce36a4cb9af5",
+      "replacements": 1
+    },
+    {
+      "file": "data/concept/cm37_00/cm37_00.cpr",
+      "original_bytes": 305344,
+      "patched_bytes": 305344,
+      "original_sha256": "7bb0d450963bb5f95c780e16028419ab2a8836f9d35b752146022f0b4e76c0c5",
+      "patched_sha256": "877dc447327667a023b456b79da8f6cd97698c49e8cdf087cb39cc5850ae48f8",
+      "replacements": 2
+    },
+    {
+      "file": "data/concept/cm37_00/cmtxt.cpr",
+      "original_bytes": 4304,
+      "patched_bytes": 4304,
+      "original_sha256": "b50a9175a290337f065d1d8ede6f3fda9b03ffca0939c6f5b7673a2eee2a8b99",
+      "patched_sha256": "e0dc6c19fc4d0c63dd4bdcaeb4df39c785d4ee708ad332f33f1720d2405c893e",
+      "replacements": 1
+    },
+    {
+      "file": "data/data/stable/script/cm01_00.cpr",
+      "original_bytes": 71872,
+      "patched_bytes": 71872,
+      "original_sha256": "e962f4842d9564253b011fb4850c112b8ec7961f91fc6f3aa319e91257fbcb34",
+      "patched_sha256": "8691ba1bf11dba9505cd2f21740d278e1f1c055bfb1e86dfd89a15819902dc8e",
+      "replacements": 3
+    }
+  ],
+  "unresolved": []
+}

@@ -86,6 +86,14 @@ def is_text_candidate(value):
 
 def existing_translations():
     translations = {}
+    if MASTER_CSV.exists():
+        with MASTER_CSV.open(encoding="utf-8-sig", newline="") as stream:
+            for row in csv.DictReader(stream):
+                if row.get("pt_br", "").strip():
+                    if row.get("english_offset"):
+                        translations[(row["file"], int(row["english_offset"], 16))] = row["pt_br"]
+                    if row.get("source_offset"):
+                        translations[("JP", row["file"], int(row["source_offset"], 16))] = row["pt_br"]
     bw1_path = OUTPUT_DIR / "BW1_0100.csv"
     if bw1_path.exists():
         with bw1_path.open(encoding="utf-8-sig", newline="") as stream:
@@ -123,7 +131,7 @@ def extract_localized_records(filename, strings, translations):
                 pt_br = translations.get((filename, voice, english.strip()), pt_br)
             status = "já traduzido" if pt_br else "aguardando tradução/revisão"
         else:
-            pt_br = ""
+            pt_br = translations.get(("JP", filename, strings[index][0]), "")
             status = "sem par em inglês; traduzir a partir do japonês"
         rows.append(
             {

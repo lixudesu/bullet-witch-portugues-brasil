@@ -16,6 +16,8 @@ Usei **GPT‑6.2 Sol** e Google Translate como apoio na tradução. Estou jogand
 
 No meu teste com o jogo original em inglês, algumas legendas da abertura já apareciam depois da fala. Observei esse atraso antes de aplicar o PT-BR. O patch mantém os tempos das legendas do jogo.
 
+Estou trabalhando em um patch separado para corrigir esse atraso.
+
 ## Capturas no jogo
 
 ![Menu com texto de apoio em português](docs/imagens/menu-ptbr.jpg)

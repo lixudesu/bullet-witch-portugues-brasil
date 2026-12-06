@@ -45,6 +45,8 @@ Esta tradução não corrige travamentos, desempenho nem atrasos de sincronizaç
 [h1]Legendas atrasadas no começo[/h1]
 No meu teste, algumas legendas do começo já apareciam atrasadas em inglês, antes da tradução. Portanto, esse atraso já existia na minha instalação sem o patch PT-BR. Esta tradução não inclui uma correção de sincronização. Isso descreve o que observei, não uma confirmação de que acontece em todas as instalações.
 
+Estou trabalhando em um patch separado para corrigir esse atraso.
+
 [h1]Como ajudar[/h1]
 Envie uma captura da tela, a fase e o trecho problemático. Sugestões de tradução e correções são bem-vindas pelas issues ou pull requests no GitHub. Nas planilhas, edite a coluna pt_br e preserve identificadores, offsets e textos de referência.
 
